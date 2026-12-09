@@ -1,0 +1,1562 @@
+﻿Время загрузки в репозиторий 09.12.2026 11:19:23 - Lily
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSource>
+		<name>ИсточникДанных2</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Месяц</dataPath>
+			<field>Месяц</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Месяц</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДФ=ММММ</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Очередь</dataPath>
+			<field>Очередь</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очередь</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Квартал</dataPath>
+			<field>Квартал</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Квартал</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДФ=к</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Год</dataPath>
+			<field>Год</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Год</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДФ=гггг</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОбъектУчета</dataPath>
+			<field>ОбъектУчета</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПлановыеЗатраты_Отселение</dataPath>
+			<field>ПлановыеЗатраты_Отселение</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Плановые затраты отселение</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФормаВзаиморасчётов</dataPath>
+			<field>ФормаВзаиморасчётов</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СтатьяРасходовДДС</dataPath>
+			<field>СтатьяРасходовДДС</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Договор</dataPath>
+			<field>Договор</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Строение</dataPath>
+			<field>Строение</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Строение</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОбъектОтселения_СтатьяЗатрат</dataPath>
+			<field>ОбъектОтселения_СтатьяЗатрат</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Объект отселения статья затрат</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Отселение</dataPath>
+			<field>Отселение</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отселение</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Площадка</dataPath>
+			<field>Площадка</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Площадка</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Договор1</dataPath>
+			<field>Договор1</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Договор1</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаОплаты</dataPath>
+			<field>ДатаОплаты</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата оплаты</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МаксимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">10</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФормыОтселения</dataPath>
+			<field>ФормыОтселения</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Формы отселения</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СтатьяДДС</dataPath>
+			<field>СтатьяДДС</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статья ДДС</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МаксимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">30</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СтатьяДДСОбОтселения</dataPath>
+			<field>СтатьяДДСОбОтселения</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статья ДДСОб отселения</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>_Итог</dataPath>
+			<field>_Итог</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Итог</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПланируемаяДатаОплаты</dataPath>
+			<field>ПланируемаяДатаОплаты</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>IDСтроки</dataPath>
+			<field>IDСтроки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>УИД_Строки</dataPath>
+			<field>УИД_Строки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПлановыеЗатраты_Отселение1</dataPath>
+			<field>ПлановыеЗатраты_Отселение1</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Плановые затраты отселение1</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФактическиеЗатраты_Отселение1</dataPath>
+			<field>ФактическиеЗатраты_Отселение1</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фактические затраты отселение1</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыделятьОтрицательные</dcscor:parameter>
+					<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Остаток</dataPath>
+			<field>Остаток</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остаток</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыделятьОтрицательные</dcscor:parameter>
+					<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КадастровыйНомер</dataPath>
+			<field>КадастровыйНомер</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кадастровый номер</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МаксимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">15</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПлощадьВладения</dataPath>
+			<field>ПлощадьВладения</field>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ГоризонтальноеПоложение</dcscor:parameter>
+					<dcscor:value xsi:type="v8ui:HorizontalAlign">Left</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ВертикальноеПоложение</dcscor:parameter>
+					<dcscor:value xsi:type="v8ui:VerticalAlign">Center</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МинимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">11</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗЛИЧНЫЕ
+	Очереди_Доступные_Подготовка.Очередь.СтатусОчереди КАК СтатусОчереди,
+	Очереди_Доступные_Подготовка.Очередь.Площадка КАК Площадка,
+	Очереди_Доступные_Подготовка.Очередь.Ссылка КАК Очередь,
+	Очереди_Доступные_Подготовка.Очередь.Ссылка КАК Ссылка,
+	Очереди_Доступные_Подготовка.Очередь.Представление КАК ОчередьПредставление
+ПОМЕСТИТЬ ВТ_Очереди_Доступные
+ИЗ
+	(ВЫБРАТЬ
+		аск_Очереди.Ссылка КАК Очередь
+	ИЗ
+		Справочник.аск_Очереди КАК аск_Очереди) КАК Очереди_Доступные_Подготовка
+ГДЕ
+	Очереди_Доступные_Подготовка.Очередь.ПометкаУдаления = ЛОЖЬ
+	И Очереди_Доступные_Подготовка.Очередь.СтатусОчереди &lt;&gt; ЗНАЧЕНИЕ(Справочник.аск_СтатусыОчереди.Архивный)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	аск_ОбъектыОтселения.Ссылка КАК Ссылка
+ПОМЕСТИТЬ ВТ_ОбъектыОтселения_Доступные
+ИЗ
+	Справочник.аск_ОбъектыОтселения КАК аск_ОбъектыОтселения
+ГДЕ
+	аск_ОбъектыОтселения.ПометкаУдаления = ЛОЖЬ
+	И аск_ОбъектыОтселения.ОчередьНаОтселение В
+			(ВЫБРАТЬ
+				ВТ_Очереди_Доступные.Ссылка
+			ИЗ
+				ВТ_Очереди_Доступные)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗЛИЧНЫЕ
+	аск_ОчередиСтатьиЗатратОчередиОтселения.Договор КАК Договор,
+	ЗНАЧЕНИЕ(Справочник.аск_Строения.ПустаяСсылка) КАК Строение,
+	аск_ОчередиСтатьиЗатратОчередиОтселения.СтатьяЗатрат КАК ОбъектОтселения_СтатьяЗатрат
+ПОМЕСТИТЬ ВТ_Договоры_Доступные
+ИЗ
+	Справочник.аск_Очереди.СтатьиЗатратОчередиОтселения КАК аск_ОчередиСтатьиЗатратОчередиОтселения
+ГДЕ
+	аск_ОчередиСтатьиЗатратОчередиОтселения.Договор.ПометкаУдаления = ЛОЖЬ
+	И аск_ОчередиСтатьиЗатратОчередиОтселения.Ссылка В
+			(ВЫБРАТЬ
+				ВТ_Очереди_Доступные.Ссылка
+			ИЗ
+				ВТ_Очереди_Доступные)
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	аск_ОбъектыОтселенияСобственники.Договор,
+	аск_ОбъектыОтселенияСобственники.Ссылка.Строение,
+	аск_ОбъектыОтселенияСобственники.Ссылка
+ИЗ
+	Справочник.аск_ОбъектыОтселения.Собственники КАК аск_ОбъектыОтселенияСобственники
+ГДЕ
+	аск_ОбъектыОтселенияСобственники.Договор.ПометкаУдаления = ЛОЖЬ
+	И аск_ОбъектыОтселенияСобственники.Ссылка В
+			(ВЫБРАТЬ
+				ВТ_ОбъектыОтселения_Доступные.Ссылка
+			ИЗ
+				ВТ_ОбъектыОтселения_Доступные)
+	И аск_ОбъектыОтселенияСобственники.Ссылка.Строение.ПометкаУдаления = ЛОЖЬ
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_Договоры_Доступные.Строение КАК Строение,
+	ВТ_Договоры_Доступные.ОбъектОтселения_СтатьяЗатрат КАК ОбъектОтселения_СтатьяЗатрат,
+	аск_ДоговорыГрафикВзаиморасчетов.Ссылка КАК Договор,
+	ВЫБОР
+		КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.Отселение))
+				И аск_ДоговорыГрафикВзаиморасчетов.ФормаОтселения = ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Деньги)
+			ТОГДА аск_ДоговорыГрафикВзаиморасчетов.СуммаОплатыКлиенту
+		ИНАЧЕ 0
+	КОНЕЦ КАК ПлановыеЗатраты_Отселение_Деньги,
+	ВЫБОР
+		КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.Отселение))
+				И аск_ДоговорыГрафикВзаиморасчетов.ФормаОтселения = ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Квартира)
+			ТОГДА аск_ДоговорыГрафикВзаиморасчетов.СуммаОплатыКлиенту
+		ИНАЧЕ 0
+	КОНЕЦ КАК ПлановыеЗатраты_Отселение_Квартира,
+	ВЫБОР
+		КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.Отселение))
+				И аск_ДоговорыГрафикВзаиморасчетов.ФормаОтселения &lt;&gt; ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Деньги)
+				И аск_ДоговорыГрафикВзаиморасчетов.ФормаОтселения &lt;&gt; ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Квартира)
+			ТОГДА аск_ДоговорыГрафикВзаиморасчетов.СуммаОплатыКлиенту
+		ИНАЧЕ 0
+	КОНЕЦ КАК ПлановыеЗатраты_Отселение_МБУ,
+	ВЫБОР
+		КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.Отселение))
+			ТОГДА аск_ДоговорыГрафикВзаиморасчетов.СуммаОплатыКлиенту
+		ИНАЧЕ 0
+	КОНЕЦ КАК ПлановыеЗатраты_Отселение,
+	ВЫБОР
+		КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.Оформление))
+			ТОГДА аск_ДоговорыГрафикВзаиморасчетов.СуммаОплатыКлиенту
+		ИНАЧЕ 0
+	КОНЕЦ КАК ПлановыеЗатраты_Оформление,
+	ВЫБОР
+		КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.НалогНаЗемлю))
+			ТОГДА аск_ДоговорыГрафикВзаиморасчетов.СуммаОплатыКлиенту
+		ИНАЧЕ 0
+	КОНЕЦ КАК ПлановыеЗатраты_НалогНаЗемлю,
+	ВЫБОР
+		КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.Подключение))
+			ТОГДА аск_ДоговорыГрафикВзаиморасчетов.СуммаОплатыКлиенту
+		ИНАЧЕ 0
+	КОНЕЦ КАК ПлановыеЗатраты_Подключение,
+	ВЫБОР
+		КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.ПроектноИзыскательскиеРаботы))
+			ТОГДА аск_ДоговорыГрафикВзаиморасчетов.СуммаОплатыКлиенту
+		ИНАЧЕ 0
+	КОНЕЦ КАК ПлановыеЗатраты_ПИР,
+	ВЫБОР
+		КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.СтроительноМонтажныеРаботы))
+			ТОГДА аск_ДоговорыГрафикВзаиморасчетов.СуммаОплатыКлиенту
+		ИНАЧЕ 0
+	КОНЕЦ КАК ПлановыеЗатраты_СМР,
+	ВЫБОР
+		КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.Прочие))
+			ТОГДА аск_ДоговорыГрафикВзаиморасчетов.СуммаОплатыКлиенту
+		ИНАЧЕ 0
+	КОНЕЦ КАК ПлановыеЗатраты_Прочие,
+	аск_ДоговорыГрафикВзаиморасчетов.ОбъектОтселения.ОчередьНаОтселение КАК Очередь,
+	ВЫБОР
+		КОГДА аск_ДоговорыГрафикВзаиморасчетов.Дата &lt;&gt; ДАТАВРЕМЯ(1, 1, 1, 0, 0, 0)
+			ТОГДА аск_ДоговорыГрафикВзаиморасчетов.Дата
+		ИНАЧЕ аск_ДоговорыГрафикВзаиморасчетов.Ссылка.СогласованнаяДатаОтселения
+	КОНЕЦ КАК ДатаДоговора,
+	ВЫБОР
+		КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.Отселение))
+				И аск_ДоговорыГрафикВзаиморасчетов.ФормаОтселения = ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.МБУ)
+			ТОГДА ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.МБУ)
+		ИНАЧЕ ВЫБОР
+				КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.Отселение))
+						И аск_ДоговорыГрафикВзаиморасчетов.ФормаОтселения = ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Деньги)
+					ТОГДА ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Деньги)
+				ИНАЧЕ ВЫБОР
+						КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.Отселение))
+								И аск_ДоговорыГрафикВзаиморасчетов.ФормаОтселения = ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Квартира)
+							ТОГДА ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Квартира)
+						ИНАЧЕ аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы
+					КОНЕЦ
+			КОНЕЦ
+	КОНЕЦ КАК СтатьяДДСОбОтселения,
+	ВЫБОР
+		КОГДА аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы В ИЕРАРХИИ (ЗНАЧЕНИЕ(Справочник.аск_ПрочиеРасходы.Отселение))
+				И аск_ДоговорыГрафикВзаиморасчетов.ФормаОтселения &lt;&gt; ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.ПустаяСсылка)
+			ТОГДА "Отселение"
+		ИНАЧЕ "Другие расходы объектов отселения"
+	КОНЕЦ КАК ФормыОтселения,
+	аск_ДоговорыГрафикВзаиморасчетов.ФормаОтселения КАК ФормаОтселенияДляСвязи,
+	аск_ДоговорыГрафикВзаиморасчетов.ПрочиеРасходы КАК СтатьяДляСвязи,
+	аск_ДоговорыГрафикВзаиморасчетов.УИД_Строки КАК УИД_Строки
+ПОМЕСТИТЬ ВТ_ПлановыеЗатраты
+ИЗ
+	Справочник.аск_Договоры.ГрафикВзаиморасчетов КАК аск_ДоговорыГрафикВзаиморасчетов
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Договоры_Доступные КАК ВТ_Договоры_Доступные
+		ПО (ВТ_Договоры_Доступные.Договор = аск_ДоговорыГрафикВзаиморасчетов.Ссылка)
+ГДЕ
+	аск_ДоговорыГрафикВзаиморасчетов.Ссылка.ТипДоговора = ЗНАЧЕНИЕ(Перечисление.аск_ТипыДоговоров.ССобственникомОбъектаОтселения)
+	И аск_ДоговорыГрафикВзаиморасчетов.Ссылка В
+			(ВЫБРАТЬ
+				ВТ_Договоры_Доступные.Договор
+			ИЗ
+				ВТ_Договоры_Доступные)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_ПлановыеЗатраты.Очередь КАК Очередь,
+	ВТ_ПлановыеЗатраты.Строение КАК Строение,
+	ВТ_ПлановыеЗатраты.ОбъектОтселения_СтатьяЗатрат КАК ОбъектОтселения_СтатьяЗатрат,
+	ВТ_ПлановыеЗатраты.Договор КАК Договор,
+	СУММА(ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Отселение_Деньги) КАК ПлановыеЗатраты_Отселение_Деньги,
+	СУММА(ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Отселение_Квартира) КАК ПлановыеЗатраты_Отселение_Квартира,
+	СУММА(ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Отселение_МБУ) КАК ПлановыеЗатраты_Отселение_МБУ,
+	СУММА(ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Отселение) КАК ПлановыеЗатраты_Отселение,
+	СУММА(ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Оформление) КАК ПлановыеЗатраты_Оформление,
+	СУММА(ВТ_ПлановыеЗатраты.ПлановыеЗатраты_НалогНаЗемлю) КАК ПлановыеЗатраты_НалогНаЗемлю,
+	СУММА(ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Подключение) КАК ПлановыеЗатраты_Подключение,
+	СУММА(ВТ_ПлановыеЗатраты.ПлановыеЗатраты_ПИР) КАК ПлановыеЗатраты_ПИР,
+	СУММА(ВТ_ПлановыеЗатраты.ПлановыеЗатраты_СМР) КАК ПлановыеЗатраты_СМР,
+	СУММА(ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Прочие) КАК ПлановыеЗатраты_Прочие,
+	ВТ_ПлановыеЗатраты.ДатаДоговора КАК ДатаДоговора,
+	ВТ_ПлановыеЗатраты.СтатьяДДСОбОтселения КАК СтатьяДДСОбОтселения,
+	ВТ_ПлановыеЗатраты.ФормыОтселения КАК ФормыОтселения,
+	ВТ_ПлановыеЗатраты.ФормаОтселенияДляСвязи КАК ФормаОтселенияДляСвязи,
+	ВТ_ПлановыеЗатраты.СтатьяДляСвязи КАК СтатьяДляСвязи,
+	ВТ_ПлановыеЗатраты.УИД_Строки КАК УИД_Строки
+ПОМЕСТИТЬ ВТ_ПлановыеЗатраты_Сгруппированные
+ИЗ
+	ВТ_ПлановыеЗатраты КАК ВТ_ПлановыеЗатраты
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ПлановыеЗатраты.Строение,
+	ВТ_ПлановыеЗатраты.ОбъектОтселения_СтатьяЗатрат,
+	ВТ_ПлановыеЗатраты.Договор,
+	ВТ_ПлановыеЗатраты.Очередь,
+	ВТ_ПлановыеЗатраты.ДатаДоговора,
+	ВТ_ПлановыеЗатраты.СтатьяДДСОбОтселения,
+	ВТ_ПлановыеЗатраты.ФормыОтселения,
+	ВТ_ПлановыеЗатраты.ФормаОтселенияДляСвязи,
+	ВТ_ПлановыеЗатраты.СтатьяДляСвязи,
+	ВТ_ПлановыеЗатраты.УИД_Строки
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки.ОбъектУчета КАК ОбъектУчета,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки.ФормаВзаиморасчётов КАК ФормаВзаиморасчётов,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки.СтатьяРасходовДДС КАК СтатьяРасходовДДС,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки.Договор КАК Договор,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки.ПланируемаяДатаОплаты КАК ПланируемаяДатаОплаты,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки.IDСтроки КАК IDСтроки,
+	СУММА(аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки.ПлановаяСуммаОстаток) КАК ПлановаяСуммаОстаток
+ПОМЕСТИТЬ Остатки
+ИЗ
+	РегистрНакопления.аск_ВзаиморасчетыПоОбъектамСПлановойДатой.Остатки КАК аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки
+
+СГРУППИРОВАТЬ ПО
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки.ОбъектУчета,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки.ФормаВзаиморасчётов,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки.СтатьяРасходовДДС,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки.Договор,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки.ПланируемаяДатаОплаты,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОстатки.IDСтроки
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОбороты.ОбъектУчета КАК ОбъектУчета,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОбороты.ФормаВзаиморасчётов КАК ФормаВзаиморасчётов,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОбороты.СтатьяРасходовДДС КАК СтатьяРасходовДДС,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОбороты.Договор КАК Договор,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОбороты.ПланируемаяДатаОплаты КАК ПланируемаяДатаОплаты,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОбороты.IDСтроки КАК IDСтроки,
+	аск_ВзаиморасчетыПоОбъектамСПлановойДатойОбороты.ПлановаяСуммаРасход КАК ПлановаяСуммаРасход
+ПОМЕСТИТЬ Факты
+ИЗ
+	РегистрНакопления.аск_ВзаиморасчетыПоОбъектамСПлановойДатой.Обороты КАК аск_ВзаиморасчетыПоОбъектамСПлановойДатойОбороты
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_ПлановыеЗатраты.Очередь КАК Очередь,
+	ВЫБОР
+		КОГДА ВТ_ПлановыеЗатраты.Строение = ЗНАЧЕНИЕ(Справочник.аск_Строения.ПустаяСсылка)
+			ТОГДА "_Расходы очереди"
+		ИНАЧЕ ВТ_ПлановыеЗатраты.Строение
+	КОНЕЦ КАК Строение,
+	ВТ_ПлановыеЗатраты.ОбъектОтселения_СтатьяЗатрат КАК ОбъектОтселения_СтатьяЗатрат,
+	ВТ_ПлановыеЗатраты.Договор КАК Договор,
+	ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Отселение_Деньги КАК ПлановыеЗатраты_Отселение_Деньги,
+	ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Отселение_Квартира КАК ПлановыеЗатраты_Отселение_Квартира,
+	ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Отселение_МБУ КАК ПлановыеЗатраты_Отселение_МБУ,
+	ВЫБОР
+		КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Отселение &lt;&gt; 0
+			ТОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Отселение
+		ИНАЧЕ ВЫБОР
+				КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_СМР &lt;&gt; 0
+					ТОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_СМР
+				ИНАЧЕ ВЫБОР
+						КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Прочие &lt;&gt; 0
+							ТОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Прочие
+						ИНАЧЕ ВЫБОР
+								КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_ПИР &lt;&gt; 0
+									ТОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_ПИР
+								ИНАЧЕ ВЫБОР
+										КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Подключение &lt;&gt; 0
+											ТОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Подключение
+										ИНАЧЕ ВЫБОР
+												КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_НалогНаЗемлю &lt;&gt; 0
+													ТОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_НалогНаЗемлю
+												ИНАЧЕ ВЫБОР
+														КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Оформление &lt;&gt; 0
+															ТОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Оформление
+														ИНАЧЕ ВЫБОР
+																КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Отселение &lt;&gt; 0
+																	ТОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Отселение
+															КОНЕЦ
+													КОНЕЦ
+											КОНЕЦ
+									КОНЕЦ
+							КОНЕЦ
+					КОНЕЦ
+			КОНЕЦ
+	КОНЕЦ КАК ПлановыеЗатраты_Отселение,
+	ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Оформление КАК ПлановыеЗатраты_Оформление,
+	ВТ_ПлановыеЗатраты.ПлановыеЗатраты_НалогНаЗемлю КАК ПлановыеЗатраты_НалогНаЗемлю,
+	ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Подключение КАК ПлановыеЗатраты_Подключение,
+	ВТ_ПлановыеЗатраты.ПлановыеЗатраты_ПИР КАК ПлановыеЗатраты_ПИР,
+	ВТ_ПлановыеЗатраты.ПлановыеЗатраты_СМР КАК ПлановыеЗатраты_СМР,
+	ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Прочие КАК ПлановыеЗатраты_Прочие,
+	ВЫБОР
+		КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Отселение &lt;&gt; 0
+			ТОГДА ВТ_ПлановыеЗатраты.Строение
+		ИНАЧЕ ВЫБОР
+				КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_СМР &lt;&gt; 0
+					ТОГДА ВТ_ПлановыеЗатраты.ОбъектОтселения_СтатьяЗатрат
+				ИНАЧЕ ВЫБОР
+						КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Прочие &lt;&gt; 0
+							ТОГДА ВТ_ПлановыеЗатраты.ОбъектОтселения_СтатьяЗатрат
+						ИНАЧЕ ВЫБОР
+								КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_ПИР &lt;&gt; 0
+									ТОГДА ВТ_ПлановыеЗатраты.ОбъектОтселения_СтатьяЗатрат
+								ИНАЧЕ ВЫБОР
+										КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Подключение &lt;&gt; 0
+											ТОГДА ВТ_ПлановыеЗатраты.ОбъектОтселения_СтатьяЗатрат
+										ИНАЧЕ ВЫБОР
+												КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_НалогНаЗемлю &lt;&gt; 0
+													ТОГДА ВТ_ПлановыеЗатраты.ОбъектОтселения_СтатьяЗатрат
+												ИНАЧЕ ВЫБОР
+														КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Оформление &lt;&gt; 0
+															ТОГДА ВТ_ПлановыеЗатраты.ОбъектОтселения_СтатьяЗатрат
+														ИНАЧЕ ВЫБОР
+																КОГДА ВТ_ПлановыеЗатраты.ПлановыеЗатраты_Отселение &lt;&gt; 0
+																	ТОГДА ВТ_ПлановыеЗатраты.ОбъектОтселения_СтатьяЗатрат
+															КОНЕЦ
+													КОНЕЦ
+											КОНЕЦ
+									КОНЕЦ
+							КОНЕЦ
+					КОНЕЦ
+			КОНЕЦ
+	КОНЕЦ КАК Отселение,
+	ВТ_ПлановыеЗатраты.ДатаДоговора КАК ДатаДоговора,
+	ВТ_ПлановыеЗатраты.Очередь.Площадка КАК Площадка,
+	ВТ_ПлановыеЗатраты.СтатьяДДСОбОтселения КАК СтатьяДДСОбОтселения,
+	ВТ_ПлановыеЗатраты.ФормыОтселения КАК ФормыОтселения,
+	ВТ_ПлановыеЗатраты.УИД_Строки КАК УИД_Строки,
+	НовыйФакт.ПлановаяСуммаОстаток КАК ПлановаяСуммаОстаток
+ПОМЕСТИТЬ Итог
+ИЗ
+	ВТ_ПлановыеЗатраты_Сгруппированные КАК ВТ_ПлановыеЗатраты
+		ЛЕВОЕ СОЕДИНЕНИЕ Остатки КАК НовыйФакт
+		ПО (НовыйФакт.Договор = ВТ_ПлановыеЗатраты.Договор)
+			И (НовыйФакт.IDСтроки = ВТ_ПлановыеЗатраты.УИД_Строки)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Итог.Площадка КАК Площадка,
+	Итог.Очередь КАК Очередь,
+	Итог.Строение КАК Строение,
+	Итог.ОбъектОтселения_СтатьяЗатрат КАК ОбъектОтселения_СтатьяЗатрат,
+	Итог.ФормыОтселения КАК ФормыОтселения,
+	Итог.Договор КАК Договор,
+	Итог.Отселение КАК Отселение,
+	Итог.СтатьяДДСОбОтселения КАК СтатьяДДС,
+	ЕСТЬNULL(Итог.ПлановыеЗатраты_Отселение, 0) КАК ПлановыеЗатраты_Отселение,
+	Итог.ДатаДоговора КАК ДатаОплаты,
+	НАЧАЛОПЕРИОДА(Итог.ДатаДоговора, МЕСЯЦ) КАК Месяц,
+	НАЧАЛОПЕРИОДА(Итог.ДатаДоговора, КВАРТАЛ) КАК Квартал,
+	НАЧАЛОПЕРИОДА(Итог.ДатаДоговора, ГОД) КАК Год,
+	Итог.Договор КАК Договор1,
+	Итог.СтатьяДДСОбОтселения КАК СтатьяДДСОбОтселения,
+	ДАТАВРЕМЯ(1, 1, 1, 0, 0, 0) КАК _Итог,
+	Итог.УИД_Строки КАК УИД_Строки,
+	ЕСТЬNULL(Итог.ПлановаяСуммаОстаток, 0) КАК Остаток,
+	ЕСТЬNULL(Итог.ПлановыеЗатраты_Отселение, 0) КАК ПлановыеЗатраты_Отселение1,
+	Факты.ПлановаяСуммаРасход КАК ФактическиеЗатраты_Отселение1
+ПОМЕСТИТЬ ИТОГСФАКТОМ
+ИЗ
+	Итог КАК Итог
+		ЛЕВОЕ СОЕДИНЕНИЕ Факты КАК Факты
+		ПО Итог.УИД_Строки = Факты.IDСтроки
+			И Итог.Договор = Факты.Договор
+
+СГРУППИРОВАТЬ ПО
+	Итог.Очередь,
+	Итог.Строение,
+	Итог.Отселение,
+	Итог.Договор,
+	Итог.ОбъектОтселения_СтатьяЗатрат,
+	Итог.ДатаДоговора,
+	Итог.Площадка,
+	Итог.СтатьяДДСОбОтселения,
+	Итог.ФормыОтселения,
+	ЕСТЬNULL(Итог.ПлановыеЗатраты_Отселение, 0),
+	НАЧАЛОПЕРИОДА(Итог.ДатаДоговора, МЕСЯЦ),
+	НАЧАЛОПЕРИОДА(Итог.ДатаДоговора, ГОД),
+	НАЧАЛОПЕРИОДА(Итог.ДатаДоговора, КВАРТАЛ),
+	Итог.УИД_Строки,
+	ЕСТЬNULL(Итог.ПлановаяСуммаОстаток, 0),
+	Факты.ПлановаяСуммаРасход,
+	Итог.Договор,
+	Итог.СтатьяДДСОбОтселения,
+	ЕСТЬNULL(Итог.ПлановыеЗатраты_Отселение, 0)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ИТОГСФАКТОМ.Договор КАК Договор,
+	ИТОГСФАКТОМ.УИД_Строки КАК УИД_Строки,
+	ИТОГСФАКТОМ.Остаток КАК Остаток1
+ПОМЕСТИТЬ ВТ
+ИЗ
+	ИТОГСФАКТОМ КАК ИТОГСФАКТОМ
+ГДЕ
+	ИТОГСФАКТОМ.Остаток &lt;&gt; 0
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ИТОГСФАКТОМ.Площадка КАК Площадка,
+	ИТОГСФАКТОМ.Очередь КАК Очередь,
+	ИТОГСФАКТОМ.Строение КАК Строение,
+	ИТОГСФАКТОМ.ОбъектОтселения_СтатьяЗатрат КАК ОбъектОтселения_СтатьяЗатрат,
+	ИТОГСФАКТОМ.ФормыОтселения КАК ФормыОтселения,
+	ИТОГСФАКТОМ.Договор КАК Договор,
+	ИТОГСФАКТОМ.Отселение КАК Отселение,
+	ИТОГСФАКТОМ.СтатьяДДС КАК СтатьяДДС,
+	ИТОГСФАКТОМ.ПлановыеЗатраты_Отселение КАК ПлановыеЗатраты_Отселение,
+	ИТОГСФАКТОМ.ДатаОплаты КАК ДатаОплаты,
+	ИТОГСФАКТОМ.Месяц КАК Месяц,
+	ИТОГСФАКТОМ.Квартал КАК Квартал,
+	ИТОГСФАКТОМ.Год КАК Год,
+	ИТОГСФАКТОМ.Договор1 КАК Договор1,
+	ИТОГСФАКТОМ.СтатьяДДСОбОтселения КАК СтатьяДДСОбОтселения,
+	ИТОГСФАКТОМ._Итог КАК _Итог,
+	ИТОГСФАКТОМ.УИД_Строки КАК УИД_Строки,
+	ИТОГСФАКТОМ.ПлановыеЗатраты_Отселение1 КАК ПлановыеЗатраты_Отселение1,
+	ИТОГСФАКТОМ.ФактическиеЗатраты_Отселение1 КАК ФактическиеЗатраты_Отселение1,
+	ИТОГСФАКТОМ.Остаток КАК Остаток,
+	ВЫБОР
+		КОГДА аск_ОбъектыОтселенияСобственники.КадастровыйНомер &lt;&gt; ""
+			ТОГДА аск_ОбъектыОтселенияСобственники.КадастровыйНомер
+		ИНАЧЕ аск_ОбъектыОтселенияСобственники.Ссылка.КадастровыйНомер
+	КОНЕЦ КАК КадастровыйНомер,
+	аск_ОбъектыОтселенияСобственники.ПлощадьВладения КАК ПлощадьВладения
+ИЗ
+	ИТОГСФАКТОМ КАК ИТОГСФАКТОМ
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ КАК ВТ
+		ПО ИТОГСФАКТОМ.Договор = ВТ.Договор
+			И ИТОГСФАКТОМ.УИД_Строки = ВТ.УИД_Строки
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.аск_ОбъектыОтселения.Собственники КАК аск_ОбъектыОтселенияСобственники
+		ПО ИТОГСФАКТОМ.Договор = аск_ОбъектыОтселенияСобственники.Договор
+			И ИТОГСФАКТОМ.Строение = аск_ОбъектыОтселенияСобственники.Ссылка.Строение</query>
+	</dataSet>
+	<totalField>
+		<dataPath>ФактическиеЗатраты_Отселение1</dataPath>
+		<expression>Сумма(ФактическиеЗатраты_Отселение1)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ПлановыеЗатраты_Отселение1</dataPath>
+		<expression>Сумма(ПлановыеЗатраты_Отселение1)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>Остаток</dataPath>
+		<expression>Сумма(Остаток)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>КадастровыйНомер</dataPath>
+		<expression>Максимум(КадастровыйНомер)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ПлощадьВладения</dataPath>
+		<expression>Максимум(ПлощадьВладения)</expression>
+	</totalField>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ТекДата</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Тек дата</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>ТекущаяДата()</expression>
+	</parameter>
+	<parameter>
+		<name>ПериодОтчета</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период отчета</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>v8:StandardPeriod</v8:Type>
+		</valueType>
+		<value xsi:type="v8:StandardPeriod">
+			<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+			<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+			<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+		</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>НачалоПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Начало периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>КонецПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Конец периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Актуальный</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Актуальные данные оперативного учета по месяцам</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СистемныеПоля.НомерПоПорядкуВГруппировке</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Очередь</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>66f91859-b45d-4847-a859-21378d489c27</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Площадка</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>9632a270-45ed-4c94-81f0-f9afa9b40e0a</dcsset:userSettingID>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Период</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>d7a2793c-a9c6-4d1a-b5ad-e97b4120e8ac</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:conditionalAppearance>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>Дата</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Дата</dcsset:left>
+							<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+							<dcsset:right xsi:type="dcscor:Field">ДатаОперации</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Дата</dcsset:left>
+							<dcsset:comparisonType>Less</dcsset:comparisonType>
+							<dcsset:right xsi:type="dcscor:Field">ПараметрыДанных.ТекДата</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветФона</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#FFFF99</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>Месяц</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Месяц</dcsset:left>
+							<dcsset:comparisonType>Filled</dcsset:comparisonType>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>Формат</dcscor:parameter>
+							<dcscor:value xsi:type="v8:LocalStringType">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ДФ=ММММ</v8:content>
+								</v8:item>
+							</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>СтатьяДДСОбОтселения</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter/>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>Текст</dcscor:parameter>
+							<dcscor:value xsi:type="v8:LocalStringType">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>                                                                                                                                                                            </v8:content>
+								</v8:item>
+							</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Античный</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>РасположениеИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">End</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>РасположениеГруппировки</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionGroupPlacement">None</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>РасположениеРесурсов</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionResourcesPlacement">Vertically</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ГоризонтальноеРасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ВертикальноеРасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьПараметрыДанных</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemTable">
+				<dcsset:column>
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>_Итог</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+							<dcsset:use>false</dcsset:use>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ПлощадьВладения</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>КадастровыйНомер</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ПлановыеЗатраты_Отселение1</dcsset:field>
+							<dcsset:lwsTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Плановые затраты отселение</v8:content>
+								</v8:item>
+							</dcsset:lwsTitle>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ФактическиеЗатраты_Отселение1</dcsset:field>
+							<dcsset:lwsTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Фактические затраты отселения</v8:content>
+								</v8:item>
+							</dcsset:lwsTitle>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Остаток</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+				</dcsset:column>
+				<dcsset:column>
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Год</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Остаток</dcsset:left>
+							<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+							<dcsset:use>false</dcsset:use>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Год</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Остаток</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:item>
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>Квартал</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:filter>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">Остаток</dcsset:left>
+								<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+								<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+							</dcsset:item>
+						</dcsset:filter>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+								<dcsset:use>false</dcsset:use>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>Квартал</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>Остаток</dcsset:field>
+							</dcsset:item>
+						</dcsset:selection>
+						<dcsset:item>
+							<dcsset:groupItems>
+								<dcsset:item xsi:type="dcsset:GroupItemField">
+									<dcsset:field>Месяц</dcsset:field>
+									<dcsset:groupType>Items</dcsset:groupType>
+									<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+									<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+									<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+								</dcsset:item>
+							</dcsset:groupItems>
+							<dcsset:filter>
+								<dcsset:item xsi:type="dcsset:FilterItemComparison">
+									<dcsset:left xsi:type="dcscor:Field">Остаток</dcsset:left>
+									<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+									<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+								</dcsset:item>
+							</dcsset:filter>
+							<dcsset:order>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+							</dcsset:order>
+							<dcsset:selection>
+								<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+									<dcsset:use>false</dcsset:use>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>Месяц</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>Остаток</dcsset:field>
+								</dcsset:item>
+							</dcsset:selection>
+							<dcsset:outputParameters>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>МакетОформления</dcscor:parameter>
+									<dcscor:value xsi:type="xs:string">Античный</dcscor:value>
+								</dcscor:item>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:use>false</dcscor:use>
+									<dcscor:parameter>РасположениеИтогов</dcscor:parameter>
+									<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+								</dcscor:item>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>РасположениеПолейГруппировки</dcscor:parameter>
+									<dcscor:value xsi:type="dcsset:DataCompositionGroupFieldsPlacement">SeparatelyAndInTotalsOnly</dcscor:value>
+								</dcscor:item>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:use>false</dcscor:use>
+									<dcscor:parameter>РасположениеГруппировки</dcscor:parameter>
+									<dcscor:value xsi:type="dcsset:DataCompositionGroupPlacement">None</dcscor:value>
+								</dcscor:item>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:use>false</dcscor:use>
+									<dcscor:parameter>РасположениеОбщихИтогов</dcscor:parameter>
+									<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+								</dcscor:item>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:use>false</dcscor:use>
+									<dcscor:parameter>АвтоПозицияРесурсов</dcscor:parameter>
+									<dcscor:value xsi:type="dcsset:DataCompositionResourcesAutoPosition">DontUse</dcscor:value>
+								</dcscor:item>
+							</dcsset:outputParameters>
+							<dcsset:item>
+								<dcsset:groupItems>
+									<dcsset:item xsi:type="dcsset:GroupItemField">
+										<dcsset:field>Остаток</dcsset:field>
+										<dcsset:groupType>Items</dcsset:groupType>
+										<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+										<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+										<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+									</dcsset:item>
+								</dcsset:groupItems>
+								<dcsset:filter>
+									<dcsset:item xsi:type="dcsset:FilterItemComparison">
+										<dcsset:left xsi:type="dcscor:Field">Остаток</dcsset:left>
+										<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+										<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+									</dcsset:item>
+								</dcsset:filter>
+								<dcsset:order>
+									<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+								</dcsset:order>
+								<dcsset:selection>
+									<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+										<dcsset:use>false</dcsset:use>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>Остаток</dcsset:field>
+									</dcsset:item>
+								</dcsset:selection>
+								<dcsset:outputParameters>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>РасположениеИтогов</dcscor:parameter>
+										<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+									</dcscor:item>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>РасположениеГруппировки</dcscor:parameter>
+										<dcscor:value xsi:type="dcsset:DataCompositionGroupPlacement">None</dcscor:value>
+									</dcscor:item>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:use>false</dcscor:use>
+										<dcscor:parameter>РасположениеРесурсов</dcscor:parameter>
+										<dcscor:value xsi:type="dcsset:DataCompositionResourcesPlacement">Vertically</dcscor:value>
+									</dcscor:item>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:use>false</dcscor:use>
+										<dcscor:parameter>РасположениеОбщихИтогов</dcscor:parameter>
+										<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+									</dcscor:item>
+								</dcsset:outputParameters>
+							</dcsset:item>
+						</dcsset:item>
+					</dcsset:item>
+				</dcsset:column>
+				<dcsset:row>
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Площадка</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+					<dcsset:conditionalAppearance>
+						<dcsset:item>
+							<dcsset:selection>
+								<dcsset:item>
+									<dcsset:field>КадастровыйНомер</dcsset:field>
+								</dcsset:item>
+								<dcsset:item>
+									<dcsset:field>ПлощадьВладения</dcsset:field>
+								</dcsset:item>
+							</dcsset:selection>
+							<dcsset:filter/>
+							<dcsset:appearance>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>Текст</dcscor:parameter>
+									<dcscor:value xsi:type="v8:LocalStringType">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content> </v8:content>
+										</v8:item>
+									</dcscor:value>
+								</dcscor:item>
+							</dcsset:appearance>
+							<dcsset:useInFieldsHeader>DontUse</dcsset:useInFieldsHeader>
+							<dcsset:useInHeader>DontUse</dcsset:useInHeader>
+							<dcsset:useInParameters>DontUse</dcsset:useInParameters>
+							<dcsset:useInFilter>DontUse</dcsset:useInFilter>
+							<dcsset:useInResourceFieldsHeader>DontUse</dcsset:useInResourceFieldsHeader>
+							<dcsset:useInOverallHeader>DontUse</dcsset:useInOverallHeader>
+							<dcsset:useInOverallResourceFieldsHeader>DontUse</dcsset:useInOverallResourceFieldsHeader>
+						</dcsset:item>
+					</dcsset:conditionalAppearance>
+					<dcsset:item>
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>Очередь</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+							<dcsset:item xsi:type="dcsset:OrderItemField">
+								<dcsset:field>Очередь</dcsset:field>
+								<dcsset:orderType>Asc</dcsset:orderType>
+							</dcsset:item>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+						</dcsset:selection>
+						<dcsset:conditionalAppearance>
+							<dcsset:item>
+								<dcsset:selection>
+									<dcsset:item>
+										<dcsset:field>КадастровыйНомер</dcsset:field>
+									</dcsset:item>
+									<dcsset:item>
+										<dcsset:field>ПлощадьВладения</dcsset:field>
+									</dcsset:item>
+								</dcsset:selection>
+								<dcsset:filter/>
+								<dcsset:appearance>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>Текст</dcscor:parameter>
+										<dcscor:value xsi:type="v8:LocalStringType">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content> </v8:content>
+											</v8:item>
+										</dcscor:value>
+									</dcscor:item>
+								</dcsset:appearance>
+								<dcsset:useInFieldsHeader>DontUse</dcsset:useInFieldsHeader>
+								<dcsset:useInHeader>DontUse</dcsset:useInHeader>
+								<dcsset:useInParameters>DontUse</dcsset:useInParameters>
+								<dcsset:useInFilter>DontUse</dcsset:useInFilter>
+								<dcsset:useInResourceFieldsHeader>DontUse</dcsset:useInResourceFieldsHeader>
+								<dcsset:useInOverallHeader>DontUse</dcsset:useInOverallHeader>
+								<dcsset:useInOverallResourceFieldsHeader>DontUse</dcsset:useInOverallResourceFieldsHeader>
+							</dcsset:item>
+						</dcsset:conditionalAppearance>
+						<dcsset:item>
+							<dcsset:groupItems>
+								<dcsset:item xsi:type="dcsset:GroupItemField">
+									<dcsset:field>Строение</dcsset:field>
+									<dcsset:groupType>Items</dcsset:groupType>
+									<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+									<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+									<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+								</dcsset:item>
+							</dcsset:groupItems>
+							<dcsset:order>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+							</dcsset:order>
+							<dcsset:selection>
+								<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+							</dcsset:selection>
+							<dcsset:conditionalAppearance>
+								<dcsset:item>
+									<dcsset:selection>
+										<dcsset:item>
+											<dcsset:field>КадастровыйНомер</dcsset:field>
+										</dcsset:item>
+										<dcsset:item>
+											<dcsset:field>ПлощадьВладения</dcsset:field>
+										</dcsset:item>
+									</dcsset:selection>
+									<dcsset:filter/>
+									<dcsset:appearance>
+										<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+											<dcscor:parameter>Текст</dcscor:parameter>
+											<dcscor:value xsi:type="v8:LocalStringType">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content> </v8:content>
+												</v8:item>
+											</dcscor:value>
+										</dcscor:item>
+									</dcsset:appearance>
+									<dcsset:useInFieldsHeader>DontUse</dcsset:useInFieldsHeader>
+									<dcsset:useInHeader>DontUse</dcsset:useInHeader>
+									<dcsset:useInParameters>DontUse</dcsset:useInParameters>
+									<dcsset:useInFilter>DontUse</dcsset:useInFilter>
+									<dcsset:useInResourceFieldsHeader>DontUse</dcsset:useInResourceFieldsHeader>
+									<dcsset:useInOverallHeader>DontUse</dcsset:useInOverallHeader>
+									<dcsset:useInOverallResourceFieldsHeader>DontUse</dcsset:useInOverallResourceFieldsHeader>
+								</dcsset:item>
+							</dcsset:conditionalAppearance>
+							<dcsset:item>
+								<dcsset:groupItems>
+									<dcsset:item xsi:type="dcsset:GroupItemField">
+										<dcsset:field>ОбъектОтселения_СтатьяЗатрат</dcsset:field>
+										<dcsset:groupType>Items</dcsset:groupType>
+										<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+										<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+										<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+									</dcsset:item>
+								</dcsset:groupItems>
+								<dcsset:order>
+									<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+								</dcsset:order>
+								<dcsset:selection>
+									<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+								</dcsset:selection>
+								<dcsset:conditionalAppearance>
+									<dcsset:item>
+										<dcsset:selection>
+											<dcsset:item>
+												<dcsset:field>КадастровыйНомер</dcsset:field>
+											</dcsset:item>
+											<dcsset:item>
+												<dcsset:field>ПлощадьВладения</dcsset:field>
+											</dcsset:item>
+										</dcsset:selection>
+										<dcsset:filter/>
+										<dcsset:appearance>
+											<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+												<dcscor:parameter>Текст</dcscor:parameter>
+												<dcscor:value xsi:type="v8:LocalStringType">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content> </v8:content>
+													</v8:item>
+												</dcscor:value>
+											</dcscor:item>
+										</dcsset:appearance>
+										<dcsset:useInFieldsHeader>DontUse</dcsset:useInFieldsHeader>
+										<dcsset:useInHeader>DontUse</dcsset:useInHeader>
+										<dcsset:useInParameters>DontUse</dcsset:useInParameters>
+										<dcsset:useInFilter>DontUse</dcsset:useInFilter>
+										<dcsset:useInResourceFieldsHeader>DontUse</dcsset:useInResourceFieldsHeader>
+										<dcsset:useInOverallHeader>DontUse</dcsset:useInOverallHeader>
+										<dcsset:useInOverallResourceFieldsHeader>DontUse</dcsset:useInOverallResourceFieldsHeader>
+									</dcsset:item>
+								</dcsset:conditionalAppearance>
+								<dcsset:item>
+									<dcsset:groupItems>
+										<dcsset:item xsi:type="dcsset:GroupItemField">
+											<dcsset:field>Договор</dcsset:field>
+											<dcsset:groupType>Items</dcsset:groupType>
+											<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+											<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+											<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+										</dcsset:item>
+									</dcsset:groupItems>
+									<dcsset:order>
+										<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+									</dcsset:order>
+									<dcsset:selection>
+										<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+									</dcsset:selection>
+									<dcsset:item>
+										<dcsset:groupItems>
+											<dcsset:item xsi:type="dcsset:GroupItemField">
+												<dcsset:field>СтатьяДДС</dcsset:field>
+												<dcsset:groupType>Items</dcsset:groupType>
+												<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+												<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+												<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+											</dcsset:item>
+											<dcsset:item xsi:type="dcsset:GroupItemField">
+												<dcsset:field>ДатаОплаты</dcsset:field>
+												<dcsset:groupType>Items</dcsset:groupType>
+												<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+												<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+												<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+											</dcsset:item>
+										</dcsset:groupItems>
+										<dcsset:order>
+											<dcsset:item xsi:type="dcsset:OrderItemAuto">
+												<dcsset:use>false</dcsset:use>
+											</dcsset:item>
+										</dcsset:order>
+										<dcsset:selection>
+											<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+										</dcsset:selection>
+										<dcsset:conditionalAppearance>
+											<dcsset:item>
+												<dcsset:selection>
+													<dcsset:item>
+														<dcsset:field>Дата</dcsset:field>
+													</dcsset:item>
+												</dcsset:selection>
+												<dcsset:filter>
+													<dcsset:item xsi:type="dcsset:FilterItemComparison">
+														<dcsset:left xsi:type="dcscor:Field">Дата</dcsset:left>
+														<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+														<dcsset:right xsi:type="dcscor:Field">ДатаОперации</dcsset:right>
+													</dcsset:item>
+													<dcsset:item xsi:type="dcsset:FilterItemComparison">
+														<dcsset:left xsi:type="dcscor:Field">Дата</dcsset:left>
+														<dcsset:comparisonType>Less</dcsset:comparisonType>
+														<dcsset:right xsi:type="dcscor:Field">ПараметрыДанных.ТекДата</dcsset:right>
+													</dcsset:item>
+												</dcsset:filter>
+												<dcsset:appearance>
+													<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+														<dcscor:parameter>ЦветФона</dcscor:parameter>
+														<dcscor:value xsi:type="v8ui:Color">#FFFF99</dcscor:value>
+													</dcscor:item>
+												</dcsset:appearance>
+											</dcsset:item>
+											<dcsset:item>
+												<dcsset:selection>
+													<dcsset:item>
+														<dcsset:field>КадастровыйНомер</dcsset:field>
+													</dcsset:item>
+													<dcsset:item>
+														<dcsset:field>ПлощадьВладения</dcsset:field>
+													</dcsset:item>
+												</dcsset:selection>
+												<dcsset:filter/>
+												<dcsset:appearance>
+													<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+														<dcscor:parameter>Текст</dcscor:parameter>
+														<dcscor:value xsi:type="v8:LocalStringType">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content> </v8:content>
+															</v8:item>
+														</dcscor:value>
+													</dcscor:item>
+												</dcsset:appearance>
+												<dcsset:useInFieldsHeader>DontUse</dcsset:useInFieldsHeader>
+												<dcsset:useInHeader>DontUse</dcsset:useInHeader>
+												<dcsset:useInParameters>DontUse</dcsset:useInParameters>
+												<dcsset:useInFilter>DontUse</dcsset:useInFilter>
+												<dcsset:useInResourceFieldsHeader>DontUse</dcsset:useInResourceFieldsHeader>
+												<dcsset:useInOverallHeader>DontUse</dcsset:useInOverallHeader>
+												<dcsset:useInOverallResourceFieldsHeader>DontUse</dcsset:useInOverallResourceFieldsHeader>
+											</dcsset:item>
+										</dcsset:conditionalAppearance>
+										<dcsset:outputParameters>
+											<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+												<dcscor:use>false</dcscor:use>
+												<dcscor:parameter>РасположениеИтогов</dcscor:parameter>
+												<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+											</dcscor:item>
+											<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+												<dcscor:use>false</dcscor:use>
+												<dcscor:parameter>РасположениеОбщихИтогов</dcscor:parameter>
+												<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+											</dcscor:item>
+										</dcsset:outputParameters>
+									</dcsset:item>
+								</dcsset:item>
+							</dcsset:item>
+						</dcsset:item>
+					</dcsset:item>
+				</dcsset:row>
+				<dcsset:outputParameters>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>РасположениеИтогов</dcscor:parameter>
+						<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>РасположениеГруппировки</dcscor:parameter>
+						<dcscor:value xsi:type="dcsset:DataCompositionGroupPlacement">None</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>ГоризонтальноеРасположениеОбщихИтогов</dcscor:parameter>
+						<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>ВертикальноеРасположениеОбщихИтогов</dcscor:parameter>
+						<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+					</dcscor:item>
+				</dcsset:outputParameters>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>
