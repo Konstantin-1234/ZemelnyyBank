@@ -1,0 +1,196 @@
+﻿Время загрузки в репозиторий 09.12.2026 11:19:23 - Lily
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Контрагент</dataPath>
+			<field>Контрагент</field>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МинимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">30</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФактОплачено</dataPath>
+			<field>ФактОплачено</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Факт оплачено</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МинимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">20</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаПоДоговору</dataPath>
+			<field>СуммаПоДоговору</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма по договору</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МинимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">20</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФормаОтселения</dataPath>
+			<field>ФормаОтселения</field>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МинимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">20</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Договор</dataPath>
+			<field>Договор</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Договор</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МинимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">30</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОбъектОтселения</dataPath>
+			<field>ОбъектОтселения</field>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МинимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">30</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	аск_ДоговорыГрафикВзаиморасчетов.Ссылка КАК Ссылка,
+	СУММА(аск_ДоговорыГрафикВзаиморасчетов.СуммаОплатыКлиенту) КАК СуммаОплатыКлиенту,
+	аск_ДоговорыГрафикВзаиморасчетов.ФормаОтселения КАК ФормаОтселения,
+	аск_ДоговорыГрафикВзаиморасчетов.Ссылка.ДоговорИсполнен КАК ДоговорИсполнен,
+	аск_ДоговорыГрафикВзаиморасчетов.Ссылка.Контрагент КАК Контрагент,
+	аск_ДоговорыГрафикВзаиморасчетов.ОбъектОтселения КАК ОбъектОтселения
+ПОМЕСТИТЬ Договоры
+ИЗ
+	Справочник.аск_Договоры.ГрафикВзаиморасчетов КАК аск_ДоговорыГрафикВзаиморасчетов
+ГДЕ
+	аск_ДоговорыГрафикВзаиморасчетов.Ссылка.ДоговорОплачен = ИСТИНА
+	И аск_ДоговорыГрафикВзаиморасчетов.Ссылка.ПометкаУдаления = ЛОЖЬ
+
+СГРУППИРОВАТЬ ПО
+	аск_ДоговорыГрафикВзаиморасчетов.Ссылка,
+	аск_ДоговорыГрафикВзаиморасчетов.ФормаОтселения,
+	аск_ДоговорыГрафикВзаиморасчетов.Ссылка.ДоговорИсполнен,
+	аск_ДоговорыГрафикВзаиморасчетов.Ссылка.Контрагент,
+	аск_ДоговорыГрафикВзаиморасчетов.ОбъектОтселения
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	аск_ВзаиморасчетыПоОбъектамУчета.Договор КАК Договор,
+	аск_ВзаиморасчетыПоОбъектамУчета.ФормаВзаиморасчётов КАК ФормаВзаиморасчётов,
+	СУММА(аск_ВзаиморасчетыПоОбъектамУчета.ВыплаченоКлиенту) КАК ВыплаченоКлиенту,
+	аск_ВзаиморасчетыПоОбъектамУчета.Контрагент КАК Контрагент
+ПОМЕСТИТЬ Факт
+ИЗ
+	РегистрНакопления.аск_ВзаиморасчетыПоОбъектамУчета КАК аск_ВзаиморасчетыПоОбъектамУчета
+ГДЕ
+	ТИПЗНАЧЕНИЯ(аск_ВзаиморасчетыПоОбъектамУчета.Регистратор) = ТИП(Документ.аск_ФактическиеОплатыПоОбъектамУчета)
+
+СГРУППИРОВАТЬ ПО
+	аск_ВзаиморасчетыПоОбъектамУчета.Договор,
+	аск_ВзаиморасчетыПоОбъектамУчета.ФормаВзаиморасчётов,
+	аск_ВзаиморасчетыПоОбъектамУчета.Контрагент
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Договоры.Ссылка КАК Договор,
+	Договоры.СуммаОплатыКлиенту КАК СуммаПоДоговору,
+	Договоры.ФормаОтселения КАК ФормаОтселения,
+	Договоры.Контрагент КАК Контрагент,
+	ЕСТЬNULL(Факт.ВыплаченоКлиенту, 0) КАК ФактОплачено,
+	Договоры.ОбъектОтселения КАК ОбъектОтселения
+ИЗ
+	Договоры КАК Договоры
+		ЛЕВОЕ СОЕДИНЕНИЕ Факт КАК Факт
+		ПО Договоры.Ссылка = Факт.Договор
+			И Договоры.ФормаОтселения = Факт.ФормаВзаиморасчётов
+			И Договоры.Контрагент = Факт.Контрагент
+ГДЕ
+	ЕСТЬNULL(Факт.ВыплаченоКлиенту, 0) &lt;&gt; Договоры.СуммаОплатыКлиенту
+	И (Договоры.ФормаОтселения = ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Квартира)
+			ИЛИ Договоры.ФормаОтселения = ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Деньги))</query>
+	</dataSet>
+	<totalField>
+		<dataPath>СуммаПоДоговору</dataPath>
+		<expression>Сумма(СуммаПоДоговору)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ФактОплачено</dataPath>
+		<expression>Сумма(ФактОплачено)</expression>
+	</totalField>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОбъектОтселения</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Договор</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Контрагент</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ФормаОтселения</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СуммаПоДоговору</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ФактОплачено</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">аск_СКД</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>
