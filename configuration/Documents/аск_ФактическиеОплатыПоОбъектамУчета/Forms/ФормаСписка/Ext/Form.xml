@@ -1,0 +1,396 @@
+﻿Время загрузки в репозиторий 09.12.2026 11:19:23 - Lily
+<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа пользовательских настроек</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="2"/>
+		</UsualGroup>
+		<Table name="Список" id="3">
+			<Representation>List</Representation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<DefaultItem>true</DefaultItem>
+			<Height>2</Height>
+			<HeaderHeight>2</HeaderHeight>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="4"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="5">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="6"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="7">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="8"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="9"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="10">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="11"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="12"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="13">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="14"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="15"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="Дата" id="16">
+					<DataPath>Список.Дата</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<Width>12</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>12</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="18"/>
+				</LabelField>
+				<LabelField name="Номер" id="19">
+					<DataPath>Список.Номер</DataPath>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>9</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="НомерКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="21"/>
+				</LabelField>
+				<LabelField name="СуммаОплатыКлиенту" id="37">
+					<DataPath>Список.СуммаОплатыКлиенту</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма оплаты</v8:content>
+						</v8:item>
+					</Title>
+					<Width>9</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>9</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="СуммаОплатыКлиентуКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="СуммаОплатыКлиентуРасширеннаяПодсказка" id="39"/>
+				</LabelField>
+				<LabelField name="СуммаПоступления" id="43">
+					<DataPath>Список.СуммаПоступления</DataPath>
+					<Width>9</Width>
+					<MaxWidth>9</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="СуммаПоступленияКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="СуммаПоступленияРасширеннаяПодсказка" id="45"/>
+				</LabelField>
+				<LabelField name="Очередь" id="25">
+					<DataPath>Список.Очередь</DataPath>
+					<ContextMenu name="ОчередьКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="ОчередьРасширеннаяПодсказка" id="27"/>
+				</LabelField>
+				<LabelField name="ОбъектОтселения" id="22">
+					<DataPath>Список.ОбъектОтселения</DataPath>
+					<ContextMenu name="ОбъектОтселенияКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ОбъектОтселенияРасширеннаяПодсказка" id="24"/>
+				</LabelField>
+				<LabelField name="Контрагент" id="28">
+					<DataPath>Список.Контрагент</DataPath>
+					<ContextMenu name="КонтрагентКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="30"/>
+				</LabelField>
+				<LabelField name="Договор" id="31">
+					<DataPath>Список.Договор</DataPath>
+					<ContextMenu name="ДоговорКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ДоговорРасширеннаяПодсказка" id="33"/>
+				</LabelField>
+				<LabelField name="СтатьяРасходовДДС" id="34">
+					<DataPath>Список.СтатьяРасходовДДС</DataPath>
+					<ContextMenu name="СтатьяРасходовДДСКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="СтатьяРасходовДДСРасширеннаяПодсказка" id="36"/>
+				</LabelField>
+				<LabelField name="ФормаВзаиморасчётов" id="40">
+					<DataPath>Список.ФормаВзаиморасчётов</DataPath>
+					<ContextMenu name="ФормаВзаиморасчётовКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="ФормаВзаиморасчётовРасширеннаяПодсказка" id="42"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	Документаск_ФактическиеОплатыПоОбъектамУчета.Ссылка КАК Ссылка,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.ПометкаУдаления КАК ПометкаУдаления,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.Номер КАК Номер,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.Дата КАК Дата,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.Проведен КАК Проведен,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.ОбъектУчета КАК ОбъектУчета,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.Контрагент КАК Контрагент,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.Договор КАК Договор,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.НомерДоговора КАК НомерДоговора,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.ДатаДоговора КАК ДатаДоговора,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.ФормаВзаиморасчётов КАК ФормаВзаиморасчётов,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.СуммаОплатыКлиенту КАК СуммаОплатыКлиенту,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.СуммаПоступления КАК СуммаПоступления,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.СтатьяРасходовДДС КАК СтатьяРасходовДДС,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.GUID КАК GUID,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.ПризнакЗагрузкиУХ КАК ПризнакЗагрузкиУХ,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.Комментарий КАК Комментарий,
+	Документаск_ФактическиеОплатыПоОбъектамУчета.МоментВремени КАК МоментВремени,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА ТИПЗНАЧЕНИЯ(Документаск_ФактическиеОплатыПоОбъектамУчета.ОбъектУчета) = ТИП(Справочник.аск_ОбъектыОтселения)
+				ТОГДА Документаск_ФактическиеОплатыПоОбъектамУчета.ОбъектУчета.ОчередьНаОтселение
+			ИНАЧЕ Документаск_ФактическиеОплатыПоОбъектамУчета.ОбъектУчета
+		КОНЕЦ КАК Справочник.аск_Очереди) КАК Очередь,
+	ВЫРАЗИТЬ(ВЫБОР
+			КОГДА ТИПЗНАЧЕНИЯ(Документаск_ФактическиеОплатыПоОбъектамУчета.ОбъектУчета) = ТИП(Справочник.аск_ОбъектыОтселения)
+				ТОГДА Документаск_ФактическиеОплатыПоОбъектамУчета.ОбъектУчета
+			ИНАЧЕ ЗНАЧЕНИЕ(Справочник.аск_ОбъектыОтселения.ПустаяСсылка)
+		КОНЕЦ КАК Справочник.аск_ОбъектыОтселения) КАК ОбъектОтселения
+ИЗ
+	Документ.аск_ФактическиеОплатыПоОбъектамУчета КАК Документаск_ФактическиеОплатыПоОбъектамУчета
+ГДЕ
+	((&amp;НачалоПериода = ДАТАВРЕМЯ(1, 1, 1)
+			ИЛИ Документаск_ФактическиеОплатыПоОбъектамУчета.Дата &gt;= &amp;НачалоПериода)
+				И (&amp;ОкончаниеПериода = ДАТАВРЕМЯ(1, 1, 1)
+			ИЛИ Документаск_ФактическиеОплатыПоОбъектамУчета.Дата &lt;= &amp;ОкончаниеПериода))</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СуммаОплатыКлиенту</dcssch:dataPath>
+					<dcssch:field>СуммаОплатыКлиенту</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ссылка</dcssch:dataPath>
+					<dcssch:field>Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Номер</dcssch:dataPath>
+					<dcssch:field>Номер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НомерДоговора</dcssch:dataPath>
+					<dcssch:field>НомерДоговора</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОбъектУчета</dcssch:dataPath>
+					<dcssch:field>ОбъектУчета</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Проведен</dcssch:dataPath>
+					<dcssch:field>Проведен</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
+					<dcssch:field>ПометкаУдаления</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Дата</dcssch:dataPath>
+					<dcssch:field>Дата</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Контрагент</dcssch:dataPath>
+					<dcssch:field>Контрагент</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Договор</dcssch:dataPath>
+					<dcssch:field>Договор</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДатаДоговора</dcssch:dataPath>
+					<dcssch:field>ДатаДоговора</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ФормаВзаиморасчётов</dcssch:dataPath>
+					<dcssch:field>ФормаВзаиморасчётов</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СтатьяРасходовДДС</dcssch:dataPath>
+					<dcssch:field>СтатьяРасходовДДС</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Комментарий</dcssch:dataPath>
+					<dcssch:field>Комментарий</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>GUID</dcssch:dataPath>
+					<dcssch:field>GUID</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПризнакЗагрузкиУХ</dcssch:dataPath>
+					<dcssch:field>ПризнакЗагрузкиУХ</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МоментВремени</dcssch:dataPath>
+					<dcssch:field>МоментВремени</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Очередь</dcssch:dataPath>
+					<dcssch:field>Очередь</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Очередь</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОбъектОтселения</dcssch:dataPath>
+					<dcssch:field>ОбъектОтселения</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Объект отселения</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВидОперации</dcssch:dataPath>
+					<dcssch:field>ВидОперации</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СуммаПоступления</dcssch:dataPath>
+					<dcssch:field>СуммаПоступления</dcssch:field>
+				</Field>
+				<Parameter>
+					<dcssch:name>НачалоПериода</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Начало периода</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</dcssch:valueType>
+					<dcssch:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcssch:value>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+					<dcssch:expression>&amp;ПериодСписка.ДатаНАчала</dcssch:expression>
+				</Parameter>
+				<Parameter>
+					<dcssch:name>ОкончаниеПериода</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Окончание периода</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</dcssch:valueType>
+					<dcssch:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcssch:value>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+					<dcssch:expression>&amp;ПериодСписка.ДатаОкончания</dcssch:expression>
+				</Parameter>
+				<Parameter>
+					<dcssch:name>ПериодСписка</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период списка</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>v8:StandardPeriod</v8:Type>
+					</dcssch:valueType>
+					<dcssch:value xsi:type="v8:StandardPeriod">
+						<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+						<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+						<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+					</dcssch:value>
+					<dcssch:useRestriction>false</dcssch:useRestriction>
+				</Parameter>
+				<MainTable>Document.аск_ФактическиеОплатыПоОбъектамУчета</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">Очередь</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:userSettingID>e2d3e7ea-93fc-48bc-9cc3-9578462dc204</dcsset:userSettingID>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">СтатьяРасходовДДС</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:userSettingID>fda640a2-ce0d-494f-bc06-34c3239db5dd</dcsset:userSettingID>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:dataParameters>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:use>false</dcscor:use>
+							<dcscor:parameter>ПериодСписка</dcscor:parameter>
+							<dcscor:value xsi:type="v8:StandardPeriod">
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</dcscor:value>
+							<dcsset:userSettingID>a7e905ce-1f7f-42c6-b03d-3bfb39706c97</dcsset:userSettingID>
+						</dcscor:item>
+					</dcsset:dataParameters>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="Реквизит1" id="2">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>
