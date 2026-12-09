@@ -1,0 +1,68 @@
+﻿Время загрузки в репозиторий 09.12.2026 11:19:23 - Lily
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="608e6c54-e3f1-4cd4-b812-dc5fcd952036">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.аск_ТипыДоговоров" category="Ref">
+				<xr:TypeId>f572bcc7-3e95-4784-b4d6-c61adaaec44c</xr:TypeId>
+				<xr:ValueId>12c7fcd0-1dbe-4462-bbc0-81862bc42fc6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.аск_ТипыДоговоров" category="Manager">
+				<xr:TypeId>9a937192-8112-406b-bcea-0ec945c0f010</xr:TypeId>
+				<xr:ValueId>e2c93024-2110-4f8b-9125-12806f70ecec</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.аск_ТипыДоговоров" category="List">
+				<xr:TypeId>ac72a5f2-e214-4464-9971-e96b56c022c2</xr:TypeId>
+				<xr:ValueId>f630c433-911f-4408-a7e5-554f5adcded5</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>аск_ТипыДоговоров</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Аск типы договоров</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="6b390f81-51f4-492b-931c-54fc05befad4">
+				<Properties>
+					<Name>ССобственникомОбъектаОтселения</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>С собственником объекта отселения</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6f31e30a-8233-4e48-859f-a852695e051d">
+				<Properties>
+					<Name>СПодрядчикамиОчередиСтроительства</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>С подрядчиками очереди строительства</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>
