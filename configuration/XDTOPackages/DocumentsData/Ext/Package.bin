@@ -1,0 +1,25 @@
+﻿Время загрузки в репозиторий 09.12.2026 11:19:23 - Lily
+<package xmlns="http://v8.1c.ru/8.1/xdto" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="http://ac1/kuznecov_1/ws/SHIFR">
+	<objectType name="ShifrType">
+		<property name="Name" type="xs:string"/>
+		<property name="Code" type="xs:string"/>
+		<property name="GUID" type="xs:string"/>
+	</objectType>
+	<objectType name="Ocheredi">
+		<property xmlns:d3p1="http://ac1/kuznecov_1/ws/SHIFR" name="Shifr" type="d3p1:ShifrType" upperBound="-1"/>
+	</objectType>
+	<objectType name="ДокументОплаты">
+		<property name="ДатаДокумента" type="xs:date"/>
+		<property name="НомерДокумента" type="xs:string"/>
+		<property name="НомерДоговора" type="xs:string"/>
+		<property name="ДатаДоговора" type="xs:date"/>
+		<property name="СуммаПлатежа" type="xs:float"/>
+		<property name="СтатьяРасходовGuid"/>
+		<property name="GUIDПлатежки" type="xs:string"/>
+		<property name="Комментарий" type="xs:string"/>
+	</objectType>
+	<objectType name="СписокПлатежекИОчередей">
+		<property xmlns:d3p1="http://ac1/kuznecov_1/ws/SHIFR" name="ДокументыОплаты" type="d3p1:ДокументОплаты" upperBound="-1"/>
+		<property xmlns:d3p1="http://ac1/kuznecov_1/ws/SHIFR" name="Очереди" type="d3p1:ShifrType" upperBound="-1"/>
+	</objectType>
+</package>
