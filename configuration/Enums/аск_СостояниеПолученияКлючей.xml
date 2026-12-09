@@ -1,0 +1,80 @@
+﻿Время загрузки в репозиторий 09.12.2026 11:19:23 - Lily
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="98e1a0be-39c7-45a9-9bb2-e1434b08ca71">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.аск_СостояниеПолученияКлючей" category="Ref">
+				<xr:TypeId>0ee53f9d-2ee5-4aa2-a7e6-9b1f2c87981e</xr:TypeId>
+				<xr:ValueId>88b3d4ad-21e2-4d08-acdf-e5882cc5f14c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.аск_СостояниеПолученияКлючей" category="Manager">
+				<xr:TypeId>05985b5c-505a-442a-a7f2-e188592057b5</xr:TypeId>
+				<xr:ValueId>ae801468-1629-4842-bf63-4f704c0a769b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.аск_СостояниеПолученияКлючей" category="List">
+				<xr:TypeId>c85f993c-1e0f-4c21-a8ef-c2ffc8f23a4a</xr:TypeId>
+				<xr:ValueId>35f9156b-5b94-4c26-8319-5bce8e88fd96</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>аск_СостояниеПолученияКлючей</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>АСК: Состояние получения ключей</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="e758f568-efb8-4130-9e53-57599c16cdd2">
+				<Properties>
+					<Name>КлючиПолучены</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Да</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9c652d9a-9a4f-4ba1-ad08-00e0ff5fa754">
+				<Properties>
+					<Name>КлючиНеПолучены</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Нет</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="07ddaed6-1afe-4037-ad32-394657fa46d2">
+				<Properties>
+					<Name>Неактульно</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>-</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Ещё не наступлил срок, или действие не требуется по другим причинам</Comment>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>
