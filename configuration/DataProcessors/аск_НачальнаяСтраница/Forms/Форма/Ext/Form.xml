@@ -1,0 +1,594 @@
+﻿Время загрузки в репозиторий 09.12.2026 11:19:23 - Lily
+<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>АСК: Земельный банк</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<ShowTitle>false</ShowTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="ГруппаФорма" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа форма</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа форма</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаФормаРасширеннаяПодсказка" id="30"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаКолонка1" id="33">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа колонка1</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа колонка1</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаКолонка1РасширеннаяПодсказка" id="34"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаСправочники" id="14">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Справочники</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа справочники</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаСправочникиРасширеннаяПодсказка" id="15"/>
+							<ChildItems>
+								<Button name="аск_ОбъектыОтселения" id="4">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_ОбъектыОтселения.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="аск_ОбъектыОтселенияРасширеннаяПодсказка" id="5"/>
+								</Button>
+								<LabelDecoration name="Декорация6" id="119">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>__________________________________</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация6КонтекстноеМеню" id="120"/>
+									<ExtendedTooltip name="Декорация6РасширеннаяПодсказка" id="121"/>
+								</LabelDecoration>
+								<Button name="Кнопка3" id="20">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_ПлощадкиЗемБанка.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка3РасширеннаяПодсказка" id="21"/>
+								</Button>
+								<Button name="Кнопка2" id="18">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_Очереди.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка2РасширеннаяПодсказка" id="19"/>
+								</Button>
+								<Button name="Кнопка4" id="22">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_Строения.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка4РасширеннаяПодсказка" id="23"/>
+								</Button>
+								<LabelDecoration name="Декорация1" id="24">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>__________________________________</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация1КонтекстноеМеню" id="25"/>
+									<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="26"/>
+								</LabelDecoration>
+								<Button name="Кнопка1" id="16">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_Контрагенты.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка1РасширеннаяПодсказка" id="17"/>
+								</Button>
+								<Button name="Кнопка16" id="64">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_Договоры.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка16РасширеннаяПодсказка" id="65"/>
+								</Button>
+								<Button name="Кнопка5" id="27">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_ФизическиеЛица.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка5РасширеннаяПодсказка" id="28"/>
+								</Button>
+								<LabelDecoration name="Декорация2" id="49">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>__________________________________</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация2КонтекстноеМеню" id="50"/>
+									<ExtendedTooltip name="Декорация2РасширеннаяПодсказка" id="51"/>
+								</LabelDecoration>
+								<Button name="Кнопка10" id="52">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_ВариантыПланирования.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка10РасширеннаяПодсказка" id="53"/>
+								</Button>
+								<Button name="Кнопка11" id="54">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_ПоказателиПланированияОчередиОбъектовСтроительства.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка11РасширеннаяПодсказка" id="55"/>
+								</Button>
+								<Button name="Кнопка15" id="75">
+									<Type>Hyperlink</Type>
+									<CommandName>0:a0db5296-2e87-4735-a43e-f642084da2aa</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка15РасширеннаяПодсказка" id="76"/>
+								</Button>
+								<Button name="Кнопка20" id="77">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_ШифрыОчередиОбъектовСтроительства.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка20РасширеннаяПодсказка" id="78"/>
+								</Button>
+								<LabelDecoration name="Декорация3" id="68">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>__________________________________</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация3КонтекстноеМеню" id="69"/>
+									<ExtendedTooltip name="Декорация3РасширеннаяПодсказка" id="70"/>
+								</LabelDecoration>
+								<Button name="Кнопка23" id="83">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_ВидОбъектовОтселения.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка23РасширеннаяПодсказка" id="84"/>
+								</Button>
+								<Button name="Кнопка17" id="66">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_ФормыОтселения.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка17РасширеннаяПодсказка" id="67"/>
+								</Button>
+								<Button name="Кнопка18" id="71">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_ПрочиеРасходы.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка18РасширеннаяПодсказка" id="72"/>
+								</Button>
+								<Button name="Кнопка19" id="73">
+									<Type>Hyperlink</Type>
+									<CommandName>0:becceea8-78c4-43f2-80c9-95623e418991</CommandName>
+									<ExtendedTooltip name="Кнопка19РасширеннаяПодсказка" id="74"/>
+								</Button>
+								<Button name="Кнопка21" id="136">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_ШаблоныОтчетовЗемельныйБанк.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка21РасширеннаяПодсказка" id="137"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаКолонка2" id="37">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа колонка2</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа колонка2</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаКолонка2РасширеннаяПодсказка" id="38"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаДокументы" id="35">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Документы</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа документы</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаДокументыРасширеннаяПодсказка" id="36"/>
+							<ChildItems>
+								<Button name="Кнопка7" id="41">
+									<Type>Hyperlink</Type>
+									<CommandName>Document.аск_ВариантыПланированияОтселения.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка7РасширеннаяПодсказка" id="42"/>
+								</Button>
+								<Button name="Кнопка26" id="89">
+									<Type>Hyperlink</Type>
+									<CommandName>Document.аск_ВариантыПланированияПоказателейОчередиСтроительства.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка26РасширеннаяПодсказка" id="90"/>
+								</Button>
+								<LabelDecoration name="Декорация7" id="122">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>__________________________________</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация7КонтекстноеМеню" id="123"/>
+									<ExtendedTooltip name="Декорация7РасширеннаяПодсказка" id="124"/>
+								</LabelDecoration>
+								<Button name="Кнопка6" id="39">
+									<Type>Hyperlink</Type>
+									<CommandName>Document.аск_ФактическиеОплатыПоОбъектамУчета.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка6РасширеннаяПодсказка" id="40"/>
+								</Button>
+								<LabelDecoration name="Декорация8" id="125">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>__________________________________</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация8КонтекстноеМеню" id="126"/>
+									<ExtendedTooltip name="Декорация8РасширеннаяПодсказка" id="127"/>
+								</LabelDecoration>
+								<Button name="Кнопка25" id="87">
+									<Type>Hyperlink</Type>
+									<CommandName>Document.аск_ЗаявкаНаОплату.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка25РасширеннаяПодсказка" id="88"/>
+								</Button>
+								<LabelDecoration name="Декорация9" id="128">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>__________________________________</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация9КонтекстноеМеню" id="129"/>
+									<ExtendedTooltip name="Декорация9РасширеннаяПодсказка" id="130"/>
+								</LabelDecoration>
+								<Button name="Кнопка22" id="81">
+									<Type>Hyperlink</Type>
+									<CommandName>Document.аск_УстановкаУтвержденнойСтоимостиОтселения.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка22РасширеннаяПодсказка" id="82"/>
+								</Button>
+								<Button name="Кнопка31" id="99">
+									<Type>Hyperlink</Type>
+									<CommandName>Document.аск_СтавкиГодовыхПоЗаймамДляФинРасходов.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка31РасширеннаяПодсказка" id="100"/>
+								</Button>
+								<LabelDecoration name="Декорация10" id="131">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>__________________________________</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация10КонтекстноеМеню" id="132"/>
+									<ExtendedTooltip name="Декорация10РасширеннаяПодсказка" id="133"/>
+								</LabelDecoration>
+								<Button name="Кнопка24" id="85">
+									<Type>Hyperlink</Type>
+									<CommandName>Document.аск_ИсторияРедатированияДоговоров.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка24РасширеннаяПодсказка" id="86"/>
+								</Button>
+								<Button name="Кнопка32" id="101">
+									<Type>Hyperlink</Type>
+									<CommandName>Document.аск_РасчетФинансовыхРасходов.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка32РасширеннаяПодсказка" id="102"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаКолонка3" id="31">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа колонка3</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа колонка3</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаКолонка3РасширеннаяПодсказка" id="32"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаОтчеты" id="6">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отчеты</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа отчеты</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаОтчетыРасширеннаяПодсказка" id="7"/>
+							<ChildItems>
+								<Button name="аск_ОперативныйУчетЗемлиАСК" id="12">
+									<Type>Hyperlink</Type>
+									<CommandName>Report.аск_КарточкаУчетаОтселения.StandardCommand.Open</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="аск_ОперативныйУчетЗемлиАСКРасширеннаяПодсказка" id="13"/>
+								</Button>
+								<Button name="ОтчетПоОплатеКлиентов" id="148">
+									<Type>Hyperlink</Type>
+									<CommandName>Report.аск_ОтчетПоДоплатеОтселенцев.StandardCommand.Open</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отчет по оплате клиентов</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ОтчетПоОплатеКлиентовРасширеннаяПодсказка" id="149"/>
+								</Button>
+								<Button name="Кнопка36" id="142">
+									<Type>Hyperlink</Type>
+									<CommandName>Document.аск_ОтчетыЗемельныйБанк.Command.ОтчетЗемельныйБанк</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка36РасширеннаяПодсказка" id="143"/>
+								</Button>
+								<Button name="Кнопка_ЗемельныйбанкАрхив" id="134">
+									<Type>Hyperlink</Type>
+									<CommandName>Document.аск_ОтчетыЗемельныйБанк.Command.ОтчетЗемельныйБанкАрхив</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка_ЗемельныйбанкАрхивРасширеннаяПодсказка" id="135"/>
+								</Button>
+								<Button name="Кнопка38" id="146">
+									<Type>Hyperlink</Type>
+									<CommandName>Report.аск_ПроверкаОплатыПоДоговорам.StandardCommand.Open</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка38РасширеннаяПодсказка" id="147"/>
+								</Button>
+								<Button name="Кнопка37" id="144">
+									<Type>Hyperlink</Type>
+									<CommandName>Report.аск_ОперативныйУчетПоМесяцам.StandardCommand.Open</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка37РасширеннаяПодсказка" id="145"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаОбработки" id="109">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Обработки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа обработки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаОбработкиРасширеннаяПодсказка" id="110"/>
+							<ChildItems>
+								<Button name="Кнопка34" id="111">
+									<Type>Hyperlink</Type>
+									<CommandName>DataProcessor.аск_РасчетФинансовыхРасходов.StandardCommand.Open</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Расчет финансовых расходов (обработка)</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="Кнопка34РасширеннаяПодсказка" id="112"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаКолонка4" id="107">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа колонка4</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа колонка4</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаКолонка4РасширеннаяПодсказка" id="108"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаЭксперт" id="43">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Эксперт</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа эксперт</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаЭкспертРасширеннаяПодсказка" id="44"/>
+							<ChildItems>
+								<Button name="Кнопка9" id="47">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_ОформлениеСтрок.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка9РасширеннаяПодсказка" id="48"/>
+								</Button>
+								<Button name="Кнопка8" id="45">
+									<Type>Hyperlink</Type>
+									<CommandName>Catalog.аск_Цвета.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка8РасширеннаяПодсказка" id="46"/>
+								</Button>
+								<Button name="Кнопка35" id="140">
+									<Type>Hyperlink</Type>
+									<CommandName>Constant.аск_ГраницаАктуальностиФинансовыхРасходов.StandardCommand.Open</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка35РасширеннаяПодсказка" id="141"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаРегистры" id="10">
+							<UserVisible>
+								<xr:Common>false</xr:Common>
+								<xr:Value name="Role.АдминистраторСистемы">true</xr:Value>
+								<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+							</UserVisible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Регистры</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа регистры</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаРегистрыРасширеннаяПодсказка" id="11"/>
+							<ChildItems>
+								<Button name="аск_ПланированиеВРазрезеОбъектовОтселения" id="8">
+									<Type>Hyperlink</Type>
+									<CommandName>InformationRegister.аск_ВариантыПланированияОтселенияПоДоговору.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="аск_ПланированиеВРазрезеОбъектовОтселенияРасширеннаяПодсказка" id="9"/>
+								</Button>
+								<Button name="Кнопка13" id="58">
+									<Type>Hyperlink</Type>
+									<CommandName>InformationRegister.аск_УтвержденныйВариантПланирования.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка13РасширеннаяПодсказка" id="59"/>
+								</Button>
+								<Button name="Кнопка30" id="97">
+									<Type>Hyperlink</Type>
+									<CommandName>InformationRegister.аск_СтавкиГодовыхПоЗаймамДляФинРасходов.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка30РасширеннаяПодсказка" id="98"/>
+								</Button>
+								<LabelDecoration name="Декорация4" id="113">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>__________________________________</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация4КонтекстноеМеню" id="114"/>
+									<ExtendedTooltip name="Декорация4РасширеннаяПодсказка" id="115"/>
+								</LabelDecoration>
+								<Button name="Кнопка27" id="91">
+									<Type>Hyperlink</Type>
+									<CommandName>InformationRegister.аск_ПланированиеОчередиСтроительстваНаДатуРеализацииЗУНаСпецзастройщика.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка27РасширеннаяПодсказка" id="92"/>
+								</Button>
+								<Button name="Кнопка29" id="95">
+									<Type>Hyperlink</Type>
+									<CommandName>InformationRegister.аск_ПланированиеПоказателейОчередиСтроительстваПоСтатьямЗатрат.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка29РасширеннаяПодсказка" id="96"/>
+								</Button>
+								<Button name="Кнопка28" id="93">
+									<Type>Hyperlink</Type>
+									<CommandName>InformationRegister.аск_ПланированиеПоказателейОчередиСтроительстваПоПоказателям.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка28РасширеннаяПодсказка" id="94"/>
+								</Button>
+								<LabelDecoration name="Декорация5" id="116">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>__________________________________</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация5КонтекстноеМеню" id="117"/>
+									<ExtendedTooltip name="Декорация5РасширеннаяПодсказка" id="118"/>
+								</LabelDecoration>
+								<Button name="Кнопка14" id="60">
+									<Type>Hyperlink</Type>
+									<CommandName>AccumulationRegister.аск_ВзаиморасчетыПоОбъектамУчета.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка14РасширеннаяПодсказка" id="61"/>
+								</Button>
+								<Button name="Кнопка33" id="138">
+									<Type>Hyperlink</Type>
+									<CommandName>AccumulationRegister.аск_ПлановыеЗатратыПоДоговорам.StandardCommand.OpenList</CommandName>
+									<TextColor>style:FormTextColor</TextColor>
+									<ExtendedTooltip name="Кнопка33РасширеннаяПодсказка" id="139"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.аск_НачальнаяСтраница</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+</Form>
