@@ -1,0 +1,300 @@
+﻿Время загрузки в репозиторий 09.12.2026 11:19:23 - Lily
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Регистратор</dataPath>
+			<field>Регистратор</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СтатьяЗатрат</dataPath>
+			<field>СтатьяЗатрат</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Договор</dataPath>
+			<field>Договор</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Контрагент</dataPath>
+			<field>Контрагент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контрагент</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Сумма</dataPath>
+			<field>Сумма</field>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	аск_ОчередиСтатьиЗатратОчередиОтселения.Договор КАК Договор
+ПОМЕСТИТЬ ВТ_Договора_использованные
+ИЗ
+	Справочник.аск_Очереди.СтатьиЗатратОчередиОтселения КАК аск_ОчередиСтатьиЗатратОчередиОтселения
+ГДЕ
+	аск_ОчередиСтатьиЗатратОчередиОтселения.Ссылка.ПометкаУдаления = ЛОЖЬ
+	И аск_ОчередиСтатьиЗатратОчередиОтселения.Договор.ПометкаУдаления = ЛОЖЬ
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	аск_ОбъектыОтселенияСобственники.Договор
+ИЗ
+	Справочник.аск_ОбъектыОтселения.Собственники КАК аск_ОбъектыОтселенияСобственники
+ГДЕ
+	аск_ОбъектыОтселенияСобственники.Ссылка.ПометкаУдаления = ЛОЖЬ
+	И аск_ОбъектыОтселенияСобственники.Договор.ПометкаУдаления = ЛОЖЬ
+	И аск_ОбъектыОтселенияСобственники.Ссылка.ОчередьНаОтселение.ПометкаУдаления = ЛОЖЬ
+	И аск_ОбъектыОтселенияСобственники.Ссылка.Строение.ПометкаУдаления = ЛОЖЬ
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	аск_УтвержденныйВариантПланированияСрезПоследних.ВариантПланирования КАК ВариантПланирования
+ПОМЕСТИТЬ ПоследУтверждПлан
+ИЗ
+	РегистрСведений.аск_УтвержденныйВариантПланирования.СрезПоследних КАК аск_УтвержденныйВариантПланированияСрезПоследних
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	аск_ПланированиеПоказателейОчередиСтроительстваПоСтатьямЗатрат.Регистратор КАК Регистратор,
+	СУММА(аск_ПланированиеПоказателейОчередиСтроительстваПоСтатьямЗатрат.Сумма) КАК Сумма,
+	аск_ПланированиеПоказателейОчередиСтроительстваПоСтатьямЗатрат.СтатьяЗатрат КАК СтатьяЗатрат
+ПОМЕСТИТЬ ИзРегистраПланированиеПоказателей
+ИЗ
+	ПоследУтверждПлан КАК ПоследУтверждПлан
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.аск_ПланированиеПоказателейОчередиСтроительстваПоСтатьямЗатрат КАК аск_ПланированиеПоказателейОчередиСтроительстваПоСтатьямЗатрат
+		ПО (аск_ПланированиеПоказателейОчередиСтроительстваПоСтатьямЗатрат.ВариантПланированияСтоимостиОтселения = ПоследУтверждПлан.ВариантПланирования)
+ГДЕ
+	аск_ПланированиеПоказателейОчередиСтроительстваПоСтатьямЗатрат.ДатаОплаты &gt;= НАЧАЛОПЕРИОДА(&amp;ТекДата, ГОД)
+	И аск_ПланированиеПоказателейОчередиСтроительстваПоСтатьямЗатрат.ДатаОплаты &lt; &amp;ДатаОперации
+	И аск_ПланированиеПоказателейОчередиСтроительстваПоСтатьямЗатрат.ВариантПланированияСтоимостиОтселения.Актуальный
+	И аск_ПланированиеПоказателейОчередиСтроительстваПоСтатьямЗатрат.ОчередьОбъектовСтроительства = &amp;Очередь
+
+СГРУППИРОВАТЬ ПО
+	аск_ПланированиеПоказателейОчередиСтроительстваПоСтатьямЗатрат.Регистратор,
+	аск_ПланированиеПоказателейОчередиСтроительстваПоСтатьямЗатрат.СтатьяЗатрат
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	аск_ВариантыПланированияОтселенияПоДоговору.Регистратор КАК Регистратор,
+	аск_ВариантыПланированияОтселенияПоДоговору.Договор КАК Договор,
+	аск_ВариантыПланированияОтселенияПоДоговору.Договор.Контрагент КАК Контрагент,
+	ВЫБОР
+		КОГДА аск_ВариантыПланированияОтселенияПоДоговору.ФормаОтселения = ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Деньги)
+			ТОГДА аск_ВариантыПланированияОтселенияПоДоговору.ФормаОтселения
+		ИНАЧЕ ВЫБОР
+				КОГДА аск_ВариантыПланированияОтселенияПоДоговору.ФормаОтселения = ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Квартира)
+					ТОГДА аск_ВариантыПланированияОтселенияПоДоговору.ФормаОтселения
+				ИНАЧЕ аск_ВариантыПланированияОтселенияПоДоговору.СтатьяЗатрат
+			КОНЕЦ
+	КОНЕЦ КАК СтатьяЗатрат,
+	СУММА(аск_ВариантыПланированияОтселенияПоДоговору.Сумма) КАК Сумма
+ПОМЕСТИТЬ ИзРегистраПланированиеПоДоговору
+ИЗ
+	ПоследУтверждПлан КАК ПоследУтверждПлан
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.аск_ВариантыПланированияОтселенияПоДоговору КАК аск_ВариантыПланированияОтселенияПоДоговору
+		ПО (аск_ВариантыПланированияОтселенияПоДоговору.ВариантПланирования = ПоследУтверждПлан.ВариантПланирования)
+ГДЕ
+	аск_ВариантыПланированияОтселенияПоДоговору.ПлановаяДатаОтселения &gt;= НАЧАЛОПЕРИОДА(&amp;ТекДата, ГОД)
+	И аск_ВариантыПланированияОтселенияПоДоговору.ПлановаяДатаОтселения &lt; &amp;ДатаОперации
+	И аск_ВариантыПланированияОтселенияПоДоговору.ВариантПланирования.Актуальный
+	И ВЫБОР
+			КОГДА ТИПЗНАЧЕНИЯ(аск_ВариантыПланированияОтселенияПоДоговору.ОбъектПланирования) = ТИП(Справочник.аск_Очереди)
+				ТОГДА аск_ВариантыПланированияОтселенияПоДоговору.ОбъектПланирования = &amp;Очередь
+			ИНАЧЕ аск_ВариантыПланированияОтселенияПоДоговору.ОбъектПланирования.ОчередьНаОтселение = &amp;Очередь
+		КОНЕЦ
+	И аск_ВариантыПланированияОтселенияПоДоговору.Договор В
+			(ВЫБРАТЬ
+				ВТ_Договора_использованные.Договор
+			ИЗ
+				ВТ_Договора_использованные)
+
+СГРУППИРОВАТЬ ПО
+	аск_ВариантыПланированияОтселенияПоДоговору.ОбъектПланирования.ОчередьНаОтселение,
+	аск_ВариантыПланированияОтселенияПоДоговору.Регистратор,
+	аск_ВариантыПланированияОтселенияПоДоговору.Договор,
+	ВЫБОР
+		КОГДА аск_ВариантыПланированияОтселенияПоДоговору.ФормаОтселения = ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Деньги)
+			ТОГДА аск_ВариантыПланированияОтселенияПоДоговору.ФормаОтселения
+		ИНАЧЕ ВЫБОР
+				КОГДА аск_ВариантыПланированияОтселенияПоДоговору.ФормаОтселения = ЗНАЧЕНИЕ(Справочник.аск_ФормыОтселения.Квартира)
+					ТОГДА аск_ВариантыПланированияОтселенияПоДоговору.ФормаОтселения
+				ИНАЧЕ аск_ВариантыПланированияОтселенияПоДоговору.СтатьяЗатрат
+			КОНЕЦ
+	КОНЕЦ,
+	аск_ВариантыПланированияОтселенияПоДоговору.Договор.Контрагент
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ИзРегистраПланированиеПоДоговору.Регистратор КАК Регистратор,
+	ИзРегистраПланированиеПоДоговору.Договор КАК Договор,
+	ИзРегистраПланированиеПоДоговору.Контрагент КАК Контрагент,
+	ИзРегистраПланированиеПоДоговору.СтатьяЗатрат КАК СтатьяЗатрат,
+	ИзРегистраПланированиеПоДоговору.Сумма КАК Сумма
+ПОМЕСТИТЬ ИТОГ
+ИЗ
+	ИзРегистраПланированиеПоДоговору КАК ИзРегистраПланированиеПоДоговору
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ИзРегистраПланированиеПоказателей.Регистратор,
+	"Прочие показатели",
+	NULL,
+	ИзРегистраПланированиеПоказателей.СтатьяЗатрат,
+	ИзРегистраПланированиеПоказателей.Сумма
+ИЗ
+	ИзРегистраПланированиеПоказателей КАК ИзРегистраПланированиеПоказателей
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ИТОГ.Регистратор КАК Регистратор,
+	ИТОГ.Договор КАК Договор,
+	ИТОГ.Контрагент КАК Контрагент,
+	ИТОГ.СтатьяЗатрат КАК СтатьяЗатрат,
+	ИТОГ.Сумма КАК Сумма
+ИЗ
+	ИТОГ КАК ИТОГ</query>
+	</dataSet>
+	<totalField>
+		<dataPath>Сумма</dataPath>
+		<expression>Сумма(Сумма)</expression>
+	</totalField>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ДатаОперации</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата операции</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ТекДата</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Тек дата</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>ТекущаяДата()</expression>
+	</parameter>
+	<parameter>
+		<name>Очередь</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Очередь</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.аск_Очереди</v8:Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.аск_ОбъектыОтселения</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Договор</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Контрагент</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СтатьяЗатрат</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Сумма</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Античный</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Регистратор</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>
