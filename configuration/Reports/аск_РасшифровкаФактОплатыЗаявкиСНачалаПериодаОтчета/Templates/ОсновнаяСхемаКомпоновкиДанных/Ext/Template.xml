@@ -1,0 +1,252 @@
+﻿Время загрузки в репозиторий 09.12.2026 11:19:23 - Lily
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОбъектУчета</dataPath>
+			<field>ОбъектУчета</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Регистратор</dataPath>
+			<field>Регистратор</field>
+			<role>
+				<dcscom:periodNumber>1</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФормаВзаиморасчётов</dataPath>
+			<field>ФормаВзаиморасчётов</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СтатьяРасходовДДС</dataPath>
+			<field>СтатьяРасходовДДС</field>
+			<useRestriction>
+				<group>true</group>
+			</useRestriction>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МаксимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">30</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Договор</dataPath>
+			<field>Договор</field>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МаксимальнаяШирина</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">30</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВыплаченоКлиенту</dataPath>
+			<field>ВыплаченоКлиенту</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Контрагент</dataPath>
+			<field>Контрагент</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДоговорУдаленИлиОтсутсвуетВОбъектеИлиОчереди</dataPath>
+			<field>ДоговорУдаленИлиОтсутсвуетВОбъектеИлиОчереди</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Договор удален или отсутсвует в объекте или очереди</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	аск_ОчередиСтатьиЗатратОчередиОтселения.Договор КАК Договор
+ПОМЕСТИТЬ ВТ_Договора_использованные
+ИЗ
+	Справочник.аск_Очереди.СтатьиЗатратОчередиОтселения КАК аск_ОчередиСтатьиЗатратОчередиОтселения
+ГДЕ
+	аск_ОчередиСтатьиЗатратОчередиОтселения.Ссылка.ПометкаУдаления = ЛОЖЬ
+	И аск_ОчередиСтатьиЗатратОчередиОтселения.Договор.ПометкаУдаления = ЛОЖЬ
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	аск_ОбъектыОтселенияСобственники.Договор
+ИЗ
+	Справочник.аск_ОбъектыОтселения.Собственники КАК аск_ОбъектыОтселенияСобственники
+ГДЕ
+	аск_ОбъектыОтселенияСобственники.Ссылка.ПометкаУдаления = ЛОЖЬ
+	И аск_ОбъектыОтселенияСобственники.Договор.ПометкаУдаления = ЛОЖЬ
+	И аск_ОбъектыОтселенияСобственники.Ссылка.ОчередьНаОтселение.ПометкаУдаления = ЛОЖЬ
+	И аск_ОбъектыОтселенияСобственники.Ссылка.Строение.ПометкаУдаления = ЛОЖЬ
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	аск_ВзаиморасчетыПоОбъектамУчета.Регистратор КАК Регистратор,
+	аск_ВзаиморасчетыПоОбъектамУчета.ОбъектУчета КАК ОбъектУчета,
+	аск_ВзаиморасчетыПоОбъектамУчета.ФормаВзаиморасчётов КАК ФормаВзаиморасчётов,
+	аск_ВзаиморасчетыПоОбъектамУчета.СтатьяРасходовДДС КАК СтатьяРасходовДДС,
+	аск_ВзаиморасчетыПоОбъектамУчета.Договор КАК Договор,
+	аск_ВзаиморасчетыПоОбъектамУчета.Контрагент КАК Контрагент,
+	СУММА(аск_ВзаиморасчетыПоОбъектамУчета.ВыплаченоКлиенту) КАК ВыплаченоКлиенту,
+	ЕСТЬNULL(ВТ_Договора_использованные.Договор, ЛОЖЬ) КАК ДоговорУдаленИлиОтсутсвуетВОбъектеИлиОчереди
+ПОМЕСТИТЬ ВТ
+ИЗ
+	РегистрНакопления.аск_ВзаиморасчетыПоОбъектамУчета КАК аск_ВзаиморасчетыПоОбъектамУчета
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Договора_использованные КАК ВТ_Договора_использованные
+		ПО аск_ВзаиморасчетыПоОбъектамУчета.Договор = ВТ_Договора_использованные.Договор
+ГДЕ
+	аск_ВзаиморасчетыПоОбъектамУчета.ДатаОперации &lt; &amp;ДатаОперации
+	И ВЫБОР
+			КОГДА ТИПЗНАЧЕНИЯ(аск_ВзаиморасчетыПоОбъектамУчета.ОбъектУчета) = ТИП(Справочник.аск_ОбъектыОтселения)
+				ТОГДА аск_ВзаиморасчетыПоОбъектамУчета.ОбъектУчета.ОчередьНаОтселение = &amp;Очередь
+			ИНАЧЕ аск_ВзаиморасчетыПоОбъектамУчета.ОбъектУчета = &amp;Очередь
+		КОНЕЦ
+	И ТИПЗНАЧЕНИЯ(аск_ВзаиморасчетыПоОбъектамУчета.Регистратор) = ТИП(Документ.аск_ФактическиеОплатыПоОбъектамУчета)
+
+СГРУППИРОВАТЬ ПО
+	аск_ВзаиморасчетыПоОбъектамУчета.Регистратор,
+	аск_ВзаиморасчетыПоОбъектамУчета.ОбъектУчета,
+	аск_ВзаиморасчетыПоОбъектамУчета.ФормаВзаиморасчётов,
+	аск_ВзаиморасчетыПоОбъектамУчета.СтатьяРасходовДДС,
+	аск_ВзаиморасчетыПоОбъектамУчета.Договор,
+	аск_ВзаиморасчетыПоОбъектамУчета.Контрагент,
+	ВТ_Договора_использованные.Договор
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ.Регистратор КАК Регистратор,
+	ВТ.ОбъектУчета КАК ОбъектУчета,
+	ВТ.ФормаВзаиморасчётов КАК ФормаВзаиморасчётов,
+	ВТ.СтатьяРасходовДДС КАК СтатьяРасходовДДС,
+	ВТ.Договор КАК Договор,
+	ВТ.Контрагент КАК Контрагент,
+	ВТ.ВыплаченоКлиенту КАК ВыплаченоКлиенту,
+	ВТ.ДоговорУдаленИлиОтсутсвуетВОбъектеИлиОчереди КАК ДоговорУдаленИлиОтсутсвуетВОбъектеИлиОчереди
+ИЗ
+	ВТ КАК ВТ</query>
+	</dataSet>
+	<totalField>
+		<dataPath>ВыплаченоКлиенту</dataPath>
+		<expression>Сумма(ВыплаченоКлиенту)</expression>
+	</totalField>
+	<parameter>
+		<name>ДатаОперации</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата операции</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>Очередь</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Очередь</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.аск_Очереди</v8:Type>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.аск_ОбъектыОтселения</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОбъектУчета</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Договор</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Контрагент</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ФормаВзаиморасчётов</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СтатьяРасходовДДС</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВыплаченоКлиенту</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:conditionalAppearance>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>ВыплаченоКлиенту</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ДоговорУдаленИлиОтсутсвуетВОбъектеИлиОчереди</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">style:NegativeTextColor</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Античный</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Регистратор</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>
