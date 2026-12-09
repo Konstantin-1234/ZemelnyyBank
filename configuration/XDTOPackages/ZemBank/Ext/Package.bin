@@ -1,0 +1,24 @@
+﻿Время загрузки в репозиторий 09.12.2026 11:19:23 - Lily
+<package xmlns="http://v8.1c.ru/8.1/xdto" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="http://ac1/kuznecov_2/ws/zembank">
+	<objectType name="Проект">
+		<property name="Наименование" type="xs:string"/>
+		<property name="Код" type="xs:string"/>
+		<property name="ПроектGUID" type="xs:string"/>
+		<property name="Версия" type="xs:string"/>
+	</objectType>
+	<objectType name="ДокументОплаты">
+		<property name="ДатаДокумента" type="xs:date"/>
+		<property name="НомерДокумента" type="xs:string"/>
+		<property name="НомерДоговора" type="xs:string"/>
+		<property name="ДатаДоговора" type="xs:date"/>
+		<property name="СуммаПлатежа" type="xs:float"/>
+		<property name="СтатьяРасходовКод" type="xs:string"/>
+		<property name="GUIDПлатежки" type="xs:string"/>
+		<property name="Комментарий" type="xs:string"/>
+		<property name="Версия" type="xs:string"/>
+	</objectType>
+	<objectType name="ИтоговыеДанные">
+		<property xmlns:d3p1="http://ac1/kuznecov_2/ws/zembank" name="Проекты" type="d3p1:Проект" upperBound="-1"/>
+		<property xmlns:d3p1="http://ac1/kuznecov_2/ws/zembank" name="ДокументыОплаты" type="d3p1:ДокументОплаты" upperBound="-1"/>
+	</objectType>
+</package>
