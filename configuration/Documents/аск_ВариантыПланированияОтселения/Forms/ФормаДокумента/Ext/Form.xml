@@ -1,0 +1,643 @@
+﻿Время загрузки в репозиторий 09.12.2026 11:19:23 - Lily
+<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="50">
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="51"/>
+			<ChildItems>
+				<UsualGroup name="Группа6" id="73">
+					<HorizontalStretch>false</HorizontalStretch>
+					<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+					<Group>AlwaysHorizontal</Group>
+					<HorizontalAlign>Left</HorizontalAlign>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="74"/>
+					<ChildItems>
+						<InputField name="Номер" id="1">
+							<DataPath>Объект.Number</DataPath>
+							<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+							<Events>
+								<Event name="OnChange">НомерПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="Дата" id="4">
+							<DataPath>Объект.Date</DataPath>
+							<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+							<Events>
+								<Event name="OnChange">ДатаПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа5" id="71">
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="72"/>
+					<ChildItems>
+						<CheckBoxField name="Согласован" id="54">
+							<DataPath>Объект.Согласован</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СогласованКонтекстноеМеню" id="55"/>
+							<ExtendedTooltip name="СогласованРасширеннаяПодсказка" id="56"/>
+							<Events>
+								<Event name="OnChange">СогласованПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<CheckBoxField name="СогласованФин" id="68">
+							<DataPath>Объект.СогласованФин</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СогласованФинКонтекстноеМеню" id="69"/>
+							<ExtendedTooltip name="СогласованФинРасширеннаяПодсказка" id="70"/>
+							<Events>
+								<Event name="OnChange">СогласованФинПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа4" id="63">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="64"/>
+			<ChildItems>
+				<Button name="ЗаполнитьПоОчереди" id="52">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ЗаполнитьПоОчереди</CommandName>
+					<ExtendedTooltip name="ЗаполнитьПоОчередиРасширеннаяПодсказка" id="53"/>
+				</Button>
+				<Button name="Отсортировать" id="61">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Отсортировать</CommandName>
+					<ExtendedTooltip name="ОтсортироватьРасширеннаяПодсказка" id="62"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа2" id="57">
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="58"/>
+			<ChildItems>
+				<UsualGroup name="Группа3" id="59">
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="60"/>
+				</UsualGroup>
+				<InputField name="ВариантПланирования" id="7">
+					<DataPath>Объект.ВариантПланирования</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ВариантПланированияКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ВариантПланированияРасширеннаяПодсказка" id="9"/>
+					<Events>
+						<Event name="OnChange">ВариантПланированияПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ОчередьОбъектов" id="10">
+					<DataPath>Объект.ОчередьОбъектов</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОчередьОбъектовКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ОчередьОбъектовРасширеннаяПодсказка" id="12"/>
+					<Events>
+						<Event name="OnChange">ОчередьОбъектовПриИзменении</Event>
+					</Events>
+				</InputField>
+				<Table name="ПланированиеОтселенияПоДоговору" id="16">
+					<Representation>List</Representation>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<DataPath>Объект.ПланированиеОтселенияПоДоговору</DataPath>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="ПланированиеОтселенияПоДоговоруКонтекстноеМеню" id="17"/>
+					<AutoCommandBar name="ПланированиеОтселенияПоДоговоруКоманднаяПанель" id="18"/>
+					<ExtendedTooltip name="ПланированиеОтселенияПоДоговоруРасширеннаяПодсказка" id="19"/>
+					<SearchStringAddition name="ПланированиеОтселенияПоДоговоруСтрокаПоиска" id="20">
+						<AdditionSource>
+							<Item>ПланированиеОтселенияПоДоговору</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ПланированиеОтселенияПоДоговоруСтрокаПоискаКонтекстноеМеню" id="21"/>
+						<ExtendedTooltip name="ПланированиеОтселенияПоДоговоруСтрокаПоискаРасширеннаяПодсказка" id="22"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ПланированиеОтселенияПоДоговоруСостояниеПросмотра" id="23">
+						<AdditionSource>
+							<Item>ПланированиеОтселенияПоДоговору</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ПланированиеОтселенияПоДоговоруСостояниеПросмотраКонтекстноеМеню" id="24"/>
+						<ExtendedTooltip name="ПланированиеОтселенияПоДоговоруСостояниеПросмотраРасширеннаяПодсказка" id="25"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ПланированиеОтселенияПоДоговоруУправлениеПоиском" id="26">
+						<AdditionSource>
+							<Item>ПланированиеОтселенияПоДоговору</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ПланированиеОтселенияПоДоговоруУправлениеПоискомКонтекстноеМеню" id="27"/>
+						<ExtendedTooltip name="ПланированиеОтселенияПоДоговоруУправлениеПоискомРасширеннаяПодсказка" id="28"/>
+					</SearchControlAddition>
+					<Events>
+						<Event name="BeforeAddRow">ПланированиеОтселенияПоДоговоруПередНачаломДобавления</Event>
+						<Event name="BeforeEditEnd">ПланированиеОтселенияПоДоговоруПередОкончаниемРедактирования</Event>
+						<Event name="OnStartEdit">ПланированиеОтселенияПоДоговоруПриНачалеРедактирования</Event>
+					</Events>
+					<ChildItems>
+						<LabelField name="ПланированиеОтселенияПоДоговоруНомерСтроки" id="29">
+							<DataPath>Объект.ПланированиеОтселенияПоДоговору.LineNumber</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПланированиеОтселенияПоДоговоруНомерСтрокиКонтекстноеМеню" id="30"/>
+							<ExtendedTooltip name="ПланированиеОтселенияПоДоговоруНомерСтрокиРасширеннаяПодсказка" id="31"/>
+						</LabelField>
+						<InputField name="ПланированиеОтселенияПоДоговоруОбъектОтселения" id="38">
+							<DataPath>Объект.ПланированиеОтселенияПоДоговору.ОбъектОтселения</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПланированиеОтселенияПоДоговоруОбъектОтселенияКонтекстноеМеню" id="39"/>
+							<ExtendedTooltip name="ПланированиеОтселенияПоДоговоруОбъектОтселенияРасширеннаяПодсказка" id="40"/>
+							<Events>
+								<Event name="OnChange">ПланированиеОтселенияПоДоговоруОбъектОтселенияПриИзменении</Event>
+								<Event name="StartChoice">ПланированиеОтселенияПоДоговоруОбъектОтселенияНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПланированиеОтселенияПоДоговоруДоговор" id="32">
+							<DataPath>Объект.ПланированиеОтселенияПоДоговору.Договор</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+							<ContextMenu name="ПланированиеОтселенияПоДоговоруДоговорКонтекстноеМеню" id="33"/>
+							<ExtendedTooltip name="ПланированиеОтселенияПоДоговоруДоговорРасширеннаяПодсказка" id="34"/>
+							<Events>
+								<Event name="OnChange">ПланированиеОтселенияПоДоговоруДоговорПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПланированиеОтселенияПоДоговоруСуммаПоДоговору" id="35">
+							<DataPath>1/0:a450c968-f60a-4482-92a4-3a5f8c94a4ce/0:552f42a0-d5e0-4e02-88de-5f9f8202b5d3</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПланированиеОтселенияПоДоговоруСуммаПоДоговоруКонтекстноеМеню" id="36"/>
+							<ExtendedTooltip name="ПланированиеОтселенияПоДоговоруСуммаПоДоговоруРасширеннаяПодсказка" id="37"/>
+							<Events>
+								<Event name="OnChange">ПланированиеОтселенияПоДоговоруСуммаПоДоговоруПриИзменении</Event>
+								<Event name="EditTextChange">ПланированиеОтселенияПоДоговоруСуммаПоДоговоруИзменениеТекстаРедактирования</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПланированиеОтселенияПоДоговоруФормаОтселения" id="65">
+							<DataPath>Объект.ПланированиеОтселенияПоДоговору.ФормаОтселения</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПланированиеОтселенияПоДоговоруФормаОтселенияКонтекстноеМеню" id="66"/>
+							<ExtendedTooltip name="ПланированиеОтселенияПоДоговоруФормаОтселенияРасширеннаяПодсказка" id="67"/>
+							<Events>
+								<Event name="OnChange">ПланированиеОтселенияПоДоговоруФормаОтселенияПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПланированиеОтселенияПоДоговоруСтатьяЗатрат" id="41">
+							<DataPath>Объект.ПланированиеОтселенияПоДоговору.СтатьяЗатрат</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПланированиеОтселенияПоДоговоруСтатьяЗатратКонтекстноеМеню" id="42"/>
+							<ExtendedTooltip name="ПланированиеОтселенияПоДоговоруСтатьяЗатратРасширеннаяПодсказка" id="43"/>
+							<Events>
+								<Event name="OnChange">ПланированиеОтселенияПоДоговоруСтатьяЗатратПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПланированиеОтселенияПоДоговоруСуммаПоОбъекту" id="44">
+							<DataPath>Объект.ПланированиеОтселенияПоДоговору.СуммаПоОбъекту</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПланированиеОтселенияПоДоговоруСуммаПоОбъектуКонтекстноеМеню" id="45"/>
+							<ExtendedTooltip name="ПланированиеОтселенияПоДоговоруСуммаПоОбъектуРасширеннаяПодсказка" id="46"/>
+							<Events>
+								<Event name="OnChange">ПланированиеОтселенияПоДоговоруСуммаПоОбъектуПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПланированиеОтселенияПоДоговоруДатаОтселения" id="47">
+							<DataPath>Объект.ПланированиеОтселенияПоДоговору.ДатаОтселения</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПланированиеОтселенияПоДоговоруДатаОтселенияКонтекстноеМеню" id="48"/>
+							<ExtendedTooltip name="ПланированиеОтселенияПоДоговоруДатаОтселенияРасширеннаяПодсказка" id="49"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Комментарий" id="13">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<Height>4</Height>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="15"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.аск_ВариантыПланированияОтселения</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.ПланированиеОтселенияПоДоговору">
+					<Column name="КлючиПолучены" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Ключи получены</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="БлокировкаДаты" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Блокировка даты</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="БлокировкаОбъектаДоговора" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Блокировка объекта договора</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="ОплатаМинус" id="4">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Оплата минус</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="ПометкаУдаленияДогвора" id="5">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Пометка удаления догвора</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="СортировкаПоКлючам" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Для команды отсортировать</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруСтатьяЗатрат</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланированиеОтселенияПоДоговору.СуммаПоОбъекту</dcsset:left>
+						<dcsset:comparisonType>Greater</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланированиеОтселенияПоДоговору.СтатьяЗатрат</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруСуммаПоДоговору</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланированиеОтселенияПоДоговору.ЗаполненаСумма</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруСуммаПоДоговору</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланированиеОтселенияПоДоговору.ОбъектОтселения</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланированиеОтселенияПоДоговору.Договор</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Доступность</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруНомерСтроки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруОбъектОтселения</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруДоговор</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруСуммаПоДоговору</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруСтатьяЗатрат</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруДатаОтселения</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруСуммаПоОбъекту</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруФормаОтселения</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланированиеОтселенияПоДоговору.КлючиПолучены</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.аск_СостояниеПолученияКлючей.КлючиПолучены</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруНомерСтроки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруОбъектОтселения</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруДоговор</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруСуммаПоДоговору</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруСтатьяЗатрат</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруДатаОтселения</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруСуммаПоОбъекту</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруФормаОтселения</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланированиеОтселенияПоДоговору.КлючиПолучены</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">web:MediumGray</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруДатаОтселения</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланированиеОтселенияПоДоговору.БлокировкаДаты</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруДоговор</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруОбъектОтселения</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланированиеОтселенияПоДоговору.БлокировкаОбъектаДоговора</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруДатаОтселения</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруДоговор</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруСуммаПоДоговору</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруФормаОтселения</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруСтатьяЗатрат</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруОбъектОтселения</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруСуммаПоОбъекту</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланированиеОтселенияПоДоговору.ПризнакДатаФакт</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланированиеОтселенияПоДоговору.КлючиПолучены</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">web:MediumGray</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Шрифт</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Font" ref="sys:DefaultGUIFont" bold="false" italic="true" underline="false" strikeout="false" kind="WindowsFont" scale="130"/>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПланированиеОтселенияПоДоговоруДоговор</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланированиеОтселенияПоДоговору.ПометкаУдаленияДогвора</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">style:SpecialTextColor</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьПоОчереди" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по очереди</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по очереди</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьПоОчереди</Action>
+		</Command>
+		<Command name="Отсортировать" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отсортировать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отсортировать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Отсортировать</Action>
+		</Command>
+	</Commands>
+</Form>
