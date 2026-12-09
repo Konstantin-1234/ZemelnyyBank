@@ -1,0 +1,117 @@
+﻿Время загрузки в репозиторий 09.12.2026 11:19:23 - Lily
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="a19e04c5-a103-43c6-9069-6b3acd0e00cb">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.аск_УтвержденныйВариантПланирования" category="Record">
+				<xr:TypeId>3c04cc32-4a06-4fe7-92ef-1316b35d0ab1</xr:TypeId>
+				<xr:ValueId>c9974521-4751-4fcc-a6a3-b35f4c829265</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.аск_УтвержденныйВариантПланирования" category="Manager">
+				<xr:TypeId>94eda8a9-02a1-4aa2-8a2f-4d4d4b8875fb</xr:TypeId>
+				<xr:ValueId>3e17de5e-75b3-4e64-abc7-a7e1c911834b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.аск_УтвержденныйВариантПланирования" category="Selection">
+				<xr:TypeId>e5e0bebb-bba2-4f73-a729-7ad14f9918a8</xr:TypeId>
+				<xr:ValueId>4f7a65b1-f7c9-40e7-a115-a69af3da89bf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.аск_УтвержденныйВариантПланирования" category="List">
+				<xr:TypeId>41cb1c41-d135-4f1e-b368-d39766bfad10</xr:TypeId>
+				<xr:ValueId>e4fb5a5f-bd96-4c7d-bf8c-8863ff79c147</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.аск_УтвержденныйВариантПланирования" category="RecordSet">
+				<xr:TypeId>5e9993cf-97a6-427d-bdde-8309f19f32ef</xr:TypeId>
+				<xr:ValueId>1faaa783-5797-4284-854e-4a977bb0bfcf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.аск_УтвержденныйВариантПланирования" category="RecordKey">
+				<xr:TypeId>cf6b929d-902c-4945-a3ec-2c05e469989c</xr:TypeId>
+				<xr:ValueId>f2225a98-6b83-4a89-9509-0fee73e9dd79</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.аск_УтвержденныйВариантПланирования" category="RecordManager">
+				<xr:TypeId>d9776368-35ef-4aa8-8032-cf99b59492a5</xr:TypeId>
+				<xr:ValueId>4eb783d8-1873-48af-bfbe-e721a2c21556</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>аск_УтвержденныйВариантПланирования</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>АСК: Утвержденная планируемая стоимость отселения (регистр)</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>true</UseStandardCommands>
+			<EditType>InDialog</EditType>
+			<DefaultRecordForm/>
+			<DefaultListForm/>
+			<AuxiliaryRecordForm/>
+			<AuxiliaryListForm/>
+			<InformationRegisterPeriodicity>Day</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+			<MainFilterOnPeriod>false</MainFilterOnPeriod>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<DataLockControlMode>Managed</DataLockControlMode>
+			<FullTextSearch>DontUse</FullTextSearch>
+			<EnableTotalsSliceFirst>false</EnableTotalsSliceFirst>
+			<EnableTotalsSliceLast>false</EnableTotalsSliceLast>
+			<RecordPresentation/>
+			<ExtendedRecordPresentation/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Регистр хранит Текущуий/Расчетный
+"Вариант планируемой стоимости отселения" Справочник.аск_ВариантыПланирования
+
+Данный элемент используется в отчётах для расчета текуще доходности.</v8:content>
+				</v8:item>
+			</Explanation>
+			<DataHistory>DontUse</DataHistory>
+			<UpdateDataHistoryImmediatelyAfterWrite>false</UpdateDataHistoryImmediatelyAfterWrite>
+			<ExecuteAfterWriteDataHistoryVersionProcessing>false</ExecuteAfterWriteDataHistoryVersionProcessing>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="1816c9c7-f55c-442d-b58e-ae609386d095">
+				<Properties>
+					<Name>ВариантПланирования</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вариант планирования</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>cfg:CatalogRef.аск_ВариантыПланирования</v8:Type>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Resource>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>
